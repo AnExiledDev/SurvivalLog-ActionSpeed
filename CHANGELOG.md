@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.10.4
+
+- With the game's new Time Flow setting on Relaxed, your sped-up actions could skip part of what they give at high speeds. They now give all of it.
+- Made for Survival Log 1.1.22650.
+
 ## 0.10.3
 
 - Mod Manager's Conflicts tab can now see what Action Speed changes in the game, like how long each action takes, so it can show when another mod changes the same things.

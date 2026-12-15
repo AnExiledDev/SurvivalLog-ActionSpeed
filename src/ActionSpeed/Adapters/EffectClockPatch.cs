@@ -224,6 +224,9 @@ internal static class EffectClockPatch
 
         public int TimeScale() => Toolset._TimeScale;
 
+        /// <summary>ActionComponent.PlayAction marks the player's action effect, and BTEffectManager.UpdateNode multiplies its step by the rate.</summary>
+        public float GamePace() => EffectId == ActionTimePace._PacedArgsId_k__BackingField ? ActionTimePace._PacedRate_k__BackingField : 1f;
+
         private ActionComponent? OwnersAction()
         {
             if (!BaseSingleton<BattleLogicWorld>.IsInstanceCreated) return null;

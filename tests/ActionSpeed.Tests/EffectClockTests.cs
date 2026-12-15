@@ -157,6 +157,62 @@ public class EffectClockTests
         Assert.Equal(6f, Published().StepOf(Started(7, UseToilet), 2f, out _));
     }
 
+    // Time Flow: the game multiplies the player's action step by its pace after the mod's prefix, so what the game
+    // ends up stepping is the returned step times the pace. At a time scale of 60 the shortest payout is 6.
+
+    [Fact]
+    public void A_sped_up_step_the_game_paces_still_stops_at_the_shortest_payout()
+    {
+        var step = Published().StepOf(Started(7, UseToilet) with { Pace = 1.5f }, 1f, out _);
+
+        Assert.Equal(6f, step * 1.5f, precision: 4);
+    }
+
+    [Fact]
+    public void A_sped_up_step_the_game_paces_still_stops_at_the_effects_end()
+    {
+        var step = Published().StepOf(Started(7, UseToilet) with { Pace = 1.5f, LifeLeft = 3f }, 1f, out _);
+
+        Assert.Equal(3f, step * 1.5f, precision: 4);
+    }
+
+    [Fact]
+    public void A_sped_up_step_the_game_paces_runs_by_the_clock_under_the_cut()
+    {
+        // 0.5 paced to 0.75, times 4 is 3, under the cut of 6.
+        var step = Published().StepOf(Started(7, UseToilet) with { Pace = 1.5f }, 0.5f, out _);
+
+        Assert.Equal(3f, step * 1.5f, precision: 4);
+    }
+
+    [Fact]
+    public void A_sped_up_step_the_game_paces_is_never_shorter_than_without_the_mod()
+    {
+        // Without the mod the game would step 7.5, which is already past the cut, so the step is left as it is.
+        Assert.Equal(5f, Published().StepOf(Started(7, UseToilet) with { Pace = 1.5f }, 5f, out _), precision: 4);
+    }
+
+    [Fact]
+    public void A_slowed_step_the_game_paces_keeps_the_slow_clock()
+    {
+        var clock = new EffectClock();
+
+        clock.Publish(new Dictionary<int, float> { [UseToilet] = 0.5f });
+
+        Assert.Equal(0.5f, clock.StepOf(Started(7, UseToilet) with { Pace = 1.5f }, 1f, out _), precision: 4);
+    }
+
+    [Theory]
+    [InlineData(1f)]
+    [InlineData(0f)]
+    [InlineData(-2f)]
+    [InlineData(float.NaN)]
+    [InlineData(float.PositiveInfinity)]
+    public void A_pace_the_game_would_not_use_counts_as_none(float pace)
+    {
+        Assert.Equal(4f, Published().StepOf(Started(7, UseToilet) with { Pace = pace }, 1f, out _));
+    }
+
     [Fact]
     public void An_effect_on_the_game_clock_takes_the_games_own_step()
     {
@@ -165,9 +221,11 @@ public class EffectClockTests
     }
 
     private readonly record struct FakeEffect(bool IsActionEffect, float FullLife, float LifeLeft, long EffectId, int? OwnersAction, bool IsTargetSearched = false, Character Who = Character.Player,
-        long WorldId = 1, int Scale = 60) : IRunningEffect
+        long WorldId = 1, int Scale = 60, float Pace = 1f) : IRunningEffect
     {
         public int? OwnersActionId() => OwnersAction;
+
+        public float GamePace() => Pace;
 
         public bool IsOwnersTargetSearched() => IsTargetSearched;
 
@@ -199,6 +257,8 @@ public class EffectClockTests
         public int? OwnersActionId() => throw Read();
 
         public int TimeScale() => throw Read();
+
+        public float GamePace() => throw Read();
 
         public bool IsOwnersTargetSearched() => throw Read();
 

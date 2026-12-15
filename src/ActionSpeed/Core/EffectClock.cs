@@ -36,6 +36,12 @@ public interface IRunningEffect : IEffectOwner
 
     /// <summary>The chapter's time scale: game seconds per unit of effect time.</summary>
     int TimeScale();
+
+    /// <summary>
+    /// How many times faster the game itself runs this effect. The game's Time Flow setting speeds up the player's
+    /// current action this way after this mod has picked the step; every other effect runs at 1.
+    /// </summary>
+    float GamePace();
 }
 
 /// <summary>
@@ -139,8 +145,16 @@ public sealed class EffectClock
 
         clock = ClockOf(effect);
 
-        return clock == 1f ? gameStep : Step(gameStep, clock, LongestStep(effect.TimeScale()), effect.LifeLeft);
+        if (clock == 1f) return gameStep;
+
+        // The game multiplies the step by its own pace after this, so the cut is worked out on the paced step.
+        var pace = Pace(effect.GamePace());
+
+        return Step(gameStep * pace, clock, LongestStep(effect.TimeScale()), effect.LifeLeft) / pace;
     }
+
+    /// <summary>A pace the game would not use (1 or less, or not a number) counts as 1.</summary>
+    private static float Pace(float pace) => pace > 1f && float.IsFinite(pace) ? pace : 1f;
 
     /// <summary>Effect ids start over in a newly loaded game, so a clock remembered from the earlier one would be wrong.</summary>
     private void ForgetEarlierGame(long worldId)

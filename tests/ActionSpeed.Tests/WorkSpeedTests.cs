@@ -94,6 +94,8 @@ public class WorkSpeedTests
 
         public int TimeScale() => 60;
 
+        public float GamePace() => 1f;
+
         public bool IsOwnersTargetSearched() => IsTargetSearched;
 
         public Character Owner() => Who;

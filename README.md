@@ -40,6 +40,8 @@ With `FreeSecondSearch` on, searching a container that has been searched before 
 
 A craft gets its speed when it starts.
 
+The game's Time Flow setting (on the difficulty screen of a new game) makes days at home after the disaster longer when it is on Relaxed, and runs your own actions faster to match, so they take about the same real time as before. Action Speed's speeds work on top of that.
+
 ## Known issues and limits
 
 - Action speeds apply to everyone doing the action, survivors and the robot included, not only you. Walking has its own speed for you, for the robot and for survivors.
@@ -53,7 +55,7 @@ A craft gets its speed when it starts.
 
 ## Requirements
 
-- Survival Log 1.1.21271. It's built for this version, so a game update can break it until the mod is updated.
+- Survival Log 1.1.22650. It's built for this version, so a game update can break it until the mod is updated.
 - The [BepInEx Pack for Survival Log](https://www.nexusmods.com/survivallog/mods/12), the BepInEx 6 (IL2CPP) build for the game.
 - [Exiled's Toolkit](https://github.com/AnExiledDev/SurvivalLog-ExiledToolkit) 0.25.0 or newer. Action Speed does not load without it. It applies settings changed on the Mod Manager's Mods screen without restarting the game, and lets each world keep its own speed settings.
 - Optional: [Mod Manager](https://www.nexusmods.com/survivallog/mods/73). With it, you can change every setting in game on its Mods screen and see what each one does, without opening the config file.
@@ -76,7 +78,7 @@ Settings live in `BepInEx\config\com.dev.survivallog.actionspeed.cfg`, created t
 
 ## Troubleshooting
 
-Built for Survival Log 1.1.21271 with BepInEx `6.0.0-be.788`.
+Built for Survival Log 1.1.22650 with BepInEx `6.0.0-be.788`.
 
 Check `BepInEx\LogOutput.log` for `===== Action Speed 0.10.3 started`. The line after it lists the action speeds in use, such as `most actions x2, except Leisure/Reading x10`, then for example `full benefits on, free second search off, work x1 for you, x1 for the robot, x1 for survivors`. Lines below it say what was hooked, such as `full benefits on, sped-up actions give everything they give at the game's pace`, `progress bars of sped-up actions fill with the action`, `walking speed x1.5 for you, x1 for the robot, x1 for survivors`, `expedition travel x2` and `crafting left at the game's pace`. A setting changed on the Mods screen writes its lines again. A line starting `could not hook` means a game update has changed that part of the game, and it stays at the game's pace until the mod is updated.
 
