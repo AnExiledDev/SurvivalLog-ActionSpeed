@@ -37,7 +37,7 @@ Every section has `All` (default `0`, follows `Everything`). Every single settin
 | `[Rest]` | `Sleep` | Sleep. |
 | | `Nap` | Snooze..., Nap, resting on the sofa or recliner and other short rests. |
 | `[Leisure]` | `Reading` | Books, magazines, newspapers, notes and letters. An action counts as reading when the game plays its reading animation or sound for it. |
-| | `Games` | Play Video Games, Play Darts, Play foosball, pool, Use Playing Cards and trying out electronics. The darts minigame has no set time, so no speed changes it. |
+| | `Games` | Play Video Games, Play Darts, Play foosball, pool, Use Playing Cards, Play Army Chess and trying out electronics. The darts minigame has no set time, so no speed changes it. |
 | | `Music` | Listen to Music, Listen to Radio and Put on Record. |
 | | `Dancing` | Dance. |
 | | `QuietTime` | Look Outside, Meditate, Journal and Do Yoga. |
@@ -55,15 +55,16 @@ Every section has `All` (default `0`, follows `Everything`). Every single settin
 | | `Tending` | Remove Weeds, Remove Pests, tilling soil and using fertilizer. |
 | `[Building]` | `Repairs` | Repair, Fix Door, Restore Power and Repair Stairs. |
 | | `Reinforcing` | Reinforce Door, Reinforce Window, Upgrade Gate and Apply Door Armor. |
-| | `Furnishing` | Install Furniture and Move Furniture. |
+| | `Furnishing` | Install Furniture and Move Furniture, including moves planned in Overall Layout. |
 | | `Demolishing` | Demolish, Dismantle and Scrap. |
 | | `Projects` | Create Rescue Beacon, Unlock Furniture, studying a build and other building projects. |
 | `[Scavenging]` | `Searching` | Search and taking supplies. |
-| | `BreakingIn` | Unlock, Pry Open, Pick Lock and Force Open. |
+| | `BreakingIn` | Unlock, Pry Open, Pick Lock, Force Open and Cut open. |
 | | `Inspecting` | View, Look Closely and Leaf Through. |
 | | `Drones` | Drone Patrol and Drone Scavenging. |
 | `[Defense]` | `Traps` | Set Trap, Install Trap, Dismantle Trap and Move Trap. |
 | | `Throwing` | Throw Molotov Cocktail, Throw Glow Stick and Fire Flare. |
+| | `Defenses` | Work on defensive devices, such as Load, Reload All, Upgrade Device, Store/Retrieve Ammo and installing or removing mods. Repairing one is under `Repairs` in `[Building]`. |
 
 For example, to make everything twice as fast but leave sleep alone: `Everything = 2` in `[Actions]` and `Sleep = 1` in `[Rest]`. To speed up only farming: `All = 3` in `[Farming]`.
 

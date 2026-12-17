@@ -6,6 +6,9 @@
 - Pull-ups, monkey bars, foosball and the other actions added in 1.2 now follow the right speed setting.
 - Resting on the sofa or recliner now follows the Nap speed, since the game made it a short nap.
 - A pet's own naps and meals no longer follow your Nap and Meals speeds.
+- Defensive devices have their own speed now, `Defenses` in `[Defense]`, for loading ammo, upgrading them and installing or removing mods. These used to follow the Repairs speed.
+- Play Army Chess now follows the Games speed instead of the Reading speed.
+- Cutting open a gate now follows the BreakingIn speed instead of the Repairs speed.
 
 ## 0.10.4
 

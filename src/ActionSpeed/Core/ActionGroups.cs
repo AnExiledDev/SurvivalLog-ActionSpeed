@@ -44,6 +44,7 @@ public enum Group
     Drones,
     Traps,
     Throwing,
+    Defenses,
     Other,
 }
 
@@ -75,7 +76,7 @@ public static class ActionGroups
         new Section("Farming", new[] { Group.Planting, Group.Watering, Group.Harvesting, Group.Tending }),
         new Section("Building", new[] { Group.Repairs, Group.Reinforcing, Group.Furnishing, Group.Demolishing, Group.Projects }),
         new Section("Scavenging", new[] { Group.Searching, Group.BreakingIn, Group.Inspecting, Group.Drones }),
-        new Section("Defense", new[] { Group.Traps, Group.Throwing }),
+        new Section("Defense", new[] { Group.Traps, Group.Throwing, Group.Defenses }),
     };
 
     private const int Food = 1;
@@ -106,7 +107,7 @@ public static class ActionGroups
         [Group.Sleep] = new[] { 5, 51, 1904, 1941, 8000 },
         [Group.Nap] = new[] { 7, 106, 200, 253, 1105, 1905, 8001 },
         [Group.Reading] = new[] { 116 },
-        [Group.Games] = new[] { 101, 111, 126, 252, 1908, 1909, 1913, 7187, 7188, 7189, 9402, Item(2508), Item(20207), Item(20208), Item(11006) },
+        [Group.Games] = new[] { 101, 111, 126, 252, 1908, 1909, 1913, 7187, 7188, 7189, 9402, Item(2508), Item(20207), Item(20208), Item(11006), Item(41025) },
         [Group.Music] = new[] { 21, 32, 105, 9066, 9067, 9068, 9076, 9089, 9090, 9094, 9095 },
         [Group.Dancing] = new[] { 9077, 9078, 9079, 9080 },
         [Group.QuietTime] = new[] { 20, 22, 24, 31, 35, 114 },
@@ -127,10 +128,11 @@ public static class ActionGroups
         [Group.Demolishing] = new[] { 45, 127, 128, 129, 130, 131, 199, 205, 1943, 9408 },
         [Group.Projects] = new[] { 36, 38, 42, 50, 55, 56, 57, 59, 60, 61, 64, 66, 67, 137, 207, 208, 209, 211, 212, 213, 215, 1921, 1922, 9118, 9119, 9123, 9124, 9125, 9126, 9301 },
         [Group.Searching] = new[] { 53, 109, 110, 1100, 1101, 1106, 1506, 1621, 1919, 1925, 1931, 1936, 9083 },
-        [Group.BreakingIn] = new[] { 65, 202, 203, 256, 257, 258, 259, 1102, 1103, 1501, 1502, 1926, 1927, 1928, 1929, 1930, 1945, 7108, 7109, 7172, 7175, Item(9045), Item(9046), Item(9069), Item(9070) },
+        [Group.BreakingIn] = new[] { 65, 202, 203, 256, 257, 258, 259, 1102, 1103, 1501, 1502, 1926, 1927, 1928, 1929, 1930, 1945, 7108, 7109, 7111, 7172, 7175, Item(9045), Item(9046), Item(9069), Item(9070) },
         [Group.Inspecting] = new[] { 40, 1104, 1107, 1503, 1504, 1505, 1601, 1602, 1603, 1604, 1605, 1606, 1932, 7170, Item(9003), Item(9089), Item(42047), Item(9073) },
         [Group.Drones] = new[] { 141, 7101, 7106, 7186, 9056, 9065, 9074, 9092, 9103 },
         [Group.Traps] = new[] { 63, 1800, 1803, 1805 },
+        [Group.Defenses] = new[] { 9180 },
         [Group.Other] = new[] { 9191 },
     });
 
@@ -144,10 +146,15 @@ public static class ActionGroups
         ["Action/Throw_Molotov"] = Group.Throwing,
         ["Action/Throw_ZombieLure"] = Group.Throwing,
         ["Action/Use_LightProp"] = Group.Throwing,
+        ["Action/TowerDevice_Reload"] = Group.Defenses,
+        ["Action/TowerDevice_Upgrade"] = Group.Defenses,
+        ["Action/TowerDevice_Mod"] = Group.Defenses,
+        ["Action/TowerDevice_SetLightAim"] = Group.Defenses,
         ["Action/VetBuildWork"] = Group.Projects,
         ["Action/Pet_Nap"] = Group.Other,
         ["Action/Pet_Eat"] = Group.Other,
         ["Action/Pet_Timed"] = Group.Other,
+        ["Action/Pet_Sleep"] = Group.Other,
     };
 
     private static readonly Dictionary<int, Group> ByItemCategory = new()
@@ -176,12 +183,15 @@ public static class ActionGroups
         .Append((Group: Group.Other, Section: ActionsSection))
         .ToDictionary(pair => pair.Group, pair => pair.Section);
 
-    /// <summary>Reading comes first because books are spread over several game types and items.</summary>
+    /// <summary>
+    /// A fixed id comes first, since Play Army Chess shows the reading pose but is a board game. Reading comes next,
+    /// because books are spread over several game types and items.
+    /// </summary>
     public static Group Of(ActionRow row)
     {
-        if (row.IsReading) return Group.Reading;
-
         if (ById.TryGetValue(row.Id, out var fixedGroup)) return fixedGroup;
+
+        if (row.IsReading) return Group.Reading;
 
         if (ByEffect.TryGetValue(row.Effect, out var effectGroup)) return effectGroup;
 

@@ -1,5 +1,5 @@
 Name: Action Speed
-Summary: Make eating, sleeping, reading, chores, farming, crafting and every other action take less game time while still giving the full benefit, so a nap twice as fast leaves you just as rested. Set one speed for everything, per section, or for each of 38 kinds of action, plus work and walking speed for you, the robot and survivors, and expedition travel time.
+Summary: Make eating, sleeping, reading, chores, farming, crafting and every other action take less game time while still giving the full benefit, so a nap twice as fast leaves you just as rested. Set one speed for everything, per section, or for each of 39 kinds of action, plus work and walking speed for you, the robot and survivors, and expedition travel time.
 
 Description (BBCode):
 [center][img]https://sldb.core-directive.com/media/save/1-save-safe.png[/img]
@@ -11,7 +11,7 @@ Short chores eat your day in Survival Log. Action Speed lets you choose how much
 
 [size=5]Main features[/size]
 [list]
-[*][b]A speed for each kind of action[/b]: 38 settings such as meals, snacks, sleep, naps, toilet, cleaning, harvesting, repairs, searching and traps. Each of the ten sections (eating, health, hygiene, rest, leisure, chores, farming, building, scavenging, defense) has one setting for the whole section, and one setting speeds up everything. Raise only what you want faster.[/*]
+[*][b]A speed for each kind of action[/b]: 39 settings such as meals, snacks, sleep, naps, toilet, cleaning, harvesting, repairs, searching, traps and defensive devices. Each of the ten sections (eating, health, hygiene, rest, leisure, chores, farming, building, scavenging, defense) has one setting for the whole section, and one setting speeds up everything. Raise only what you want faster.[/*]
 [*][b]Full benefits[/b]: a sped-up action still gives everything it gives at the game's pace. Sleep twice as fast and you wake up just as rested. You can turn this off to cut sped-up actions short instead.[/*]
 [*][b]Free second search[/b]: searching a container you have already searched opens it at once, so it costs no time and, on an expedition, no exposure. Off by default.[/*]
 [*][b]Reading[/b]: one speed for every book, magazine, newspaper, note and letter.[/*]
@@ -71,7 +71,7 @@ Open source under MIT: [url=https://github.com/AnExiledDev/SurvivalLog-ActionSpe
 
 [size=5]主要功能[/size]
 [list]
-[*][b]每种动作单独调速[/b]：共 38 项，例如正餐、零食、睡觉、打盹、如厕、打扫、收获、修理、搜索和陷阱。十个分类（吃喝、健康、卫生、休息、休闲、家务、种植、建造、搜刮、防御）各有一项统一设置，另有一项设置可以加快所有动作。只需调快你想加快的。[/*]
+[*][b]每种动作单独调速[/b]：共 39 项，例如正餐、零食、睡觉、打盹、如厕、打扫、收获、修理、搜索、陷阱和防御装置。十个分类（吃喝、健康、卫生、休息、休闲、家务、种植、建造、搜刮、防御）各有一项统一设置，另有一项设置可以加快所有动作。只需调快你想加快的。[/*]
 [*][b]效果不减[/b]：加速后的动作仍有和原速时一样的全部效果。睡觉快一倍，醒来照样休息得一样足。也可以关掉此项，让加速的动作直接提前结束。[/*]
 [*][b]搜过的不再花时间[/b]：再次搜寻已经搜过的容器会立即打开，不花时间，外出探索时也不会增加暴露值。默认关闭。[/*]
 [*][b]阅读[/b]：所有书籍、杂志、报纸、笔记和信件共用一个速度。[/*]

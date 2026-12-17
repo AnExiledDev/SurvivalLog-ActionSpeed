@@ -36,7 +36,7 @@ internal sealed class ActionSettings
         ["Farming"] = ("planting, watering, harvesting and tending crops", "播种、浇水、收获和照料作物"),
         ["Building"] = ("repairs, reinforcing, furniture, demolishing and building projects", "修理、加固、家具、拆除和建造项目"),
         ["Scavenging"] = ("searching, breaking in, inspecting and drones", "搜索、破门开锁、查看和无人机"),
-        ["Defense"] = ("traps and throwing", "陷阱和投掷"),
+        ["Defense"] = ("traps, throwing and defensive devices", "陷阱、投掷和防御装置"),
     };
 
     private static readonly Dictionary<Group, (string English, string Chinese)> GroupCovers = new()
@@ -52,7 +52,7 @@ internal sealed class ActionSettings
         [Group.Sleep] = ("Sleep.", "睡觉。"),
         [Group.Nap] = ("Naps and short rests, such as Snooze..., Nap and resting on the sofa.", "打盹和小憩，例如打盹、小睡一会、在沙发上休息。"),
         [Group.Reading] = ("Reading books, magazines, newspapers, notes and letters.", "阅读书籍、杂志、报纸、笔记和信件。"),
-        [Group.Games] = ("Games, such as Play Video Games, Play Darts, Play foosball, Use Playing Cards and trying out electronics.", "游戏，例如玩电视游戏、玩下飞镖、玩桌上足球、使用纸牌，以及试玩电器。"),
+        [Group.Games] = ("Games, such as Play Video Games, Play Darts, Play foosball, Use Playing Cards, Play Army Chess and trying out electronics.", "游戏，例如玩电视游戏、玩下飞镖、玩桌上足球、使用纸牌、下军棋，以及试玩电器。"),
         [Group.Music] = ("Music, such as Listen to Music, Listen to Radio and Put on Record.", "音乐，例如听音乐、听收音机、放唱片。"),
         [Group.Dancing] = ("Dance.", "跳舞。"),
         [Group.QuietTime] = ("Quiet time, such as Look Outside, Meditate, Journal and Do Yoga.", "独处时光，例如观察窗外、冥想、写日记、瑜伽。"),
@@ -70,15 +70,16 @@ internal sealed class ActionSettings
         [Group.Tending] = ("Tending crops, such as Remove Weeds, Remove Pests, tilling soil and using fertilizer.", "照料作物，例如除草、除虫、翻土和施肥。"),
         [Group.Repairs] = ("Repairs, such as Repair, Fix Door, Restore Power and Repair Stairs.", "修理，例如修理设施、修补房门、修复电力、修楼梯。"),
         [Group.Reinforcing] = ("Reinforcing, such as Reinforce Door, Reinforce Window and Upgrade Gate.", "加固，例如加固房门、加固窗户、升级大门。"),
-        [Group.Furnishing] = ("Install Furniture and Move Furniture.", "安装家具、移动家具。"),
+        [Group.Furnishing] = ("Install Furniture and Move Furniture, including moves planned in Overall Layout.", "安装家具、移动家具，也包括在整体布局里安排的移动。"),
         [Group.Demolishing] = ("Demolish, Dismantle and Scrap.", "拆除设施和回收。"),
         [Group.Projects] = ("Building projects, such as Create Rescue Beacon, Unlock Furniture and studying a build.", "建造项目，例如制作救援信标、解锁家具、研究构造。"),
         [Group.Searching] = ("Search and taking supplies.", "搜索和拿取物资。"),
-        [Group.BreakingIn] = ("Getting through locks and doors, such as Unlock, Pry Open, Pick Lock and Force Open.", "开锁破门，例如解锁、强行撬开、撬锁、强行打开。"),
+        [Group.BreakingIn] = ("Getting through locks and doors, such as Unlock, Pry Open, Pick Lock, Force Open and Cut open.", "开锁破门，例如解锁、强行撬开、撬锁、强行打开、剪开。"),
         [Group.Inspecting] = ("Looking things over, such as View, Look Closely and Leaf Through.", "查看物品，例如查看、仔细看看、翻阅。"),
         [Group.Drones] = ("Drone work, such as Drone Patrol and Drone Scavenging.", "无人机任务，例如无人机巡逻、无人机搜刮。"),
         [Group.Traps] = ("Set Trap, Install Trap, Dismantle Trap and Move Trap.", "设置、安装、拆除和移动陷阱。"),
         [Group.Throwing] = ("Throwing, such as Throw Molotov Cocktail, Throw Glow Stick and Fire Flare.", "投掷，例如投掷燃烧瓶、扔荧光棒、发射信号弹。"),
+        [Group.Defenses] = ("Work on defensive devices, such as Load, Reload All, Upgrade Device, Store/Retrieve Ammo and installing or removing mods. Repairing one is under Repairs in [Building].", "操作防御装置，例如装填、全部装填、升级装置、存取弹药，以及装上或卸下改装件。修理防御装置算在 [Building] 的 Repairs 里。"),
         [Group.Other] = ("Every action no other setting covers, such as Talk, Stroke Pet and switching electronics on and off. What a pet does by itself is here too.", "其他设置都不包含的动作，例如交谈、抚摸宠物、开关电器。宠物自己做的事也在这里。"),
     };
 

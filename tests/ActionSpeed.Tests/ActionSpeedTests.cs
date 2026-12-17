@@ -42,6 +42,18 @@ public class DecideTests
         Assert.Equal(new ActionDecision(1800f, 1f, Reason.GameSpeed), ActionSpeeds.Decide(Eat(), Settings(foodSpeed: 1f)));
     }
 
+    [Theory]
+    [InlineData(253, Rest, Group.Nap)] // resting on the sofa or recliner: 4 hours before 1.2, half an hour since
+    [InlineData(254, 4, Group.Cleaning)] // cleaning the toilet or bathtub: 1 hour before 1.2, half an hour since
+    public void The_shorter_nap_and_cleaning_from_1_2_are_sped_up_from_the_new_time(int id, int type, Group group)
+    {
+        var halfHour = new ActionRow(id, "action", type, 1800f);
+        var twice = new Dictionary<Group, float> { [group] = 2f };
+
+        Assert.Equal(900f, ActionSpeeds.Decide(halfHour, new SpeedSettings(twice, new Dictionary<int, float>(), FullBenefits: true)).Lasts);
+        Assert.Equal(900f, ActionSpeeds.Decide(halfHour, new SpeedSettings(twice, new Dictionary<int, float>(), FullBenefits: false)).During);
+    }
+
     [Fact]
     public void A_group_with_no_speed_set_keeps_the_game_duration()
     {

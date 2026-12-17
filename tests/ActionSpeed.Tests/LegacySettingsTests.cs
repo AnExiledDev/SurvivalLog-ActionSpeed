@@ -75,6 +75,7 @@ public class LegacySettingsTests
         Assert.Equal(1f, resolved[Group.Cleaning]);
         Assert.Equal(1f, resolved[Group.Sleep]);
         Assert.Equal(1f, resolved[Group.Repairs]);
+        Assert.Equal(1f, resolved[Group.Defenses]);
         Assert.Equal(2f, resolved[Group.Projects]);
         Assert.Equal(2f, resolved[Group.Searching]);
         Assert.Equal(2f, resolved[Group.Other]);

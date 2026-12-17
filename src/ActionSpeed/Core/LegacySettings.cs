@@ -76,6 +76,7 @@ public static class LegacySettings
         [Group.Drones] = Other,
         [Group.Traps] = RepairFurniture,
         [Group.Throwing] = RepairFurniture,
+        [Group.Defenses] = RepairFurniture,
         [Group.Other] = Other,
     };
 
