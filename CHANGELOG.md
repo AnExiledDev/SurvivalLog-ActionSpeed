@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.10.5
+
+- Made for Survival Log 1.2.24330.
+- Pull-ups, monkey bars, foosball and the other actions added in 1.2 now follow the right speed setting.
+- Resting on the sofa or recliner now follows the Nap speed, since the game made it a short nap.
+- A pet's own naps and meals no longer follow your Nap and Meals speeds.
+
 ## 0.10.4
 
 - With the game's new Time Flow setting on Relaxed, your sped-up actions could skip part of what they give at high speeds. They now give all of it.

@@ -50,14 +50,14 @@ internal sealed class ActionSettings
         [Group.Toilet] = ("Use Toilet and the other toilet actions.", "上厕所（坐下就开始……）和其他如厕动作。"),
         [Group.Washing] = ("Washing up, such as Wash Hands, Take a Bath and Brush Teeth.", "洗漱，例如洗手、洗澡、刷牙。"),
         [Group.Sleep] = ("Sleep.", "睡觉。"),
-        [Group.Nap] = ("Naps and short rests, such as Snooze... and Nap.", "打盹和小憩，例如打盹、小睡一会。"),
+        [Group.Nap] = ("Naps and short rests, such as Snooze..., Nap and resting on the sofa.", "打盹和小憩，例如打盹、小睡一会、在沙发上休息。"),
         [Group.Reading] = ("Reading books, magazines, newspapers, notes and letters.", "阅读书籍、杂志、报纸、笔记和信件。"),
-        [Group.Games] = ("Games, such as Play Video Games, Play Darts, Use Playing Cards and trying out electronics.", "游戏，例如玩电视游戏、玩下飞镖、使用纸牌，以及试玩电器。"),
+        [Group.Games] = ("Games, such as Play Video Games, Play Darts, Play foosball, Use Playing Cards and trying out electronics.", "游戏，例如玩电视游戏、玩下飞镖、玩桌上足球、使用纸牌，以及试玩电器。"),
         [Group.Music] = ("Music, such as Listen to Music, Listen to Radio and Put on Record.", "音乐，例如听音乐、听收音机、放唱片。"),
         [Group.Dancing] = ("Dance.", "跳舞。"),
         [Group.QuietTime] = ("Quiet time, such as Look Outside, Meditate, Journal and Do Yoga.", "独处时光，例如观察窗外、冥想、写日记、瑜伽。"),
         [Group.Relaxing] = ("Relaxing, such as Rest, Massage, Look in Mirror, Admire and View Artwork.", "放松，例如休息、按摩、照镜子、鉴赏、欣赏画作。"),
-        [Group.Workouts] = ("Exercise, such as Work Out, Running, Do Push-ups and Use Dumbbells.", "运动，例如锻炼、跑步、做俯卧撑、使用哑铃。"),
+        [Group.Workouts] = ("Exercise, such as Work Out, Running, Do Push-ups, Pull-ups and Use Dumbbells.", "运动，例如锻炼、跑步、做俯卧撑、引体向上、使用哑铃。"),
         [Group.Cleaning] = ("Cleaning, such as Clean, Disinfect and Do Laundry.", "打扫，例如打扫卫生、消毒、洗衣服。"),
         [Group.Organizing] = ("Organizing, such as Organize Items, Put Away and Check Supplies.", "整理，例如整理物品、收起来、清点物资。"),
         [Group.BoilingWater] = ("Boil Water.", "烧水。"),
@@ -79,7 +79,7 @@ internal sealed class ActionSettings
         [Group.Drones] = ("Drone work, such as Drone Patrol and Drone Scavenging.", "无人机任务，例如无人机巡逻、无人机搜刮。"),
         [Group.Traps] = ("Set Trap, Install Trap, Dismantle Trap and Move Trap.", "设置、安装、拆除和移动陷阱。"),
         [Group.Throwing] = ("Throwing, such as Throw Molotov Cocktail, Throw Glow Stick and Fire Flare.", "投掷，例如投掷燃烧瓶、扔荧光棒、发射信号弹。"),
-        [Group.Other] = ("Every action no other setting covers, such as Talk and switching electronics on and off.", "其他设置都不包含的动作，例如交谈、开关电器。"),
+        [Group.Other] = ("Every action no other setting covers, such as Talk, Stroke Pet and switching electronics on and off. What a pet does by itself is here too.", "其他设置都不包含的动作，例如交谈、抚摸宠物、开关电器。宠物自己做的事也在这里。"),
     };
 
     private readonly ConfigEntry<float> _everything;

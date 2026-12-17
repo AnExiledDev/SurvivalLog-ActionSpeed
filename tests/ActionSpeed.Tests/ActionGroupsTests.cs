@@ -8,7 +8,10 @@ public class ActionGroupsTests
     private const int FurnitureUse = 0;
     private const int FoodType = 1;
     private const int RestType = 2;
+    private const int LeisureType = 3;
+    private const int QuietType = 5;
     private const int OtherType = 8;
+    private const int WorkType = 10;
 
     private const int FoodItem = 1;
     private const int DrugItem = 2;
@@ -69,6 +72,42 @@ public class ActionGroupsTests
         Assert.Equal(Group.Meals, Of(2999, FoodType));
         Assert.Equal(Group.Other, Of(2999, OtherType));
         Assert.Equal(Group.Other, Of(2999, FurnitureUse));
+    }
+
+    [Theory]
+    [InlineData(253, RestType, Group.Nap)] // resting on the sofa or recliner, a half hour nap since 1.2
+    [InlineData(9406, QuietType, Group.Workouts)] // Pull-ups
+    [InlineData(9407, QuietType, Group.Workouts)] // Climb the Monkey Bars
+    [InlineData(9402, LeisureType, Group.Games)] // Playing pool
+    [InlineData(7187, LeisureType, Group.Games)] // Play foosball
+    [InlineData(7188, WorkType, Group.Games)] // Throw Large Paper Airplane
+    [InlineData(9408, WorkType, Group.Demolishing)] // Scrap
+    [InlineData(9150, WorkType, Group.Reinforcing)] // Apply Door Armor
+    [InlineData(9191, RestType, Group.Other)] // Use Radio, on the military radio
+    [InlineData(9301, FurnitureUse, Group.Projects)] // Upgrade breeding furniture
+    [InlineData(7186, FurnitureUse, Group.Drones)] // Drone Recon
+    [InlineData(7108, OtherType, Group.BreakingIn)] // Unlock with Key
+    [InlineData(7170, OtherType, Group.Inspecting)] // Inspect
+    public void Actions_added_in_1_2_land_with_their_kind_instead_of_where_their_game_type_drops_them(int id, int type, Group expected)
+    {
+        Assert.Equal(expected, Of(id, type));
+    }
+
+    [Fact]
+    public void The_veterans_building_work_is_a_project_whatever_its_id()
+    {
+        Assert.Equal(Group.Projects, Of(7121, FurnitureUse, effect: "Action/VetBuildWork"));
+        Assert.Equal(Group.Projects, Of(7145, FurnitureUse, effect: "Action/VetBuildWork"));
+    }
+
+    [Theory]
+    [InlineData(9261, RestType, "Action/Pet_Nap")]
+    [InlineData(9266, FoodType, "Action/Pet_Eat")]
+    [InlineData(9265, LeisureType, "Action/Pet_Timed")]
+    [InlineData(9302, RestType, "Action/Pet_Timed")]
+    public void A_pets_own_naps_and_meals_do_not_follow_your_nap_or_meal_speed(int id, int type, string effect)
+    {
+        Assert.Equal(Group.Other, Of(id, type, effect: effect));
     }
 
     [Fact]

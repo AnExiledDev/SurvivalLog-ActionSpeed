@@ -15,7 +15,7 @@ Every action and the setting it follows are listed in `BepInEx\action-speed-acti
 | Setting | Default | What it does |
 | --- | --- | --- |
 | `Everything` | `1` | Speed of every action, unless a section's `All` or a single setting says otherwise. `0` or less counts as 1. |
-| `Other` | `0` | Every action no other setting covers, such as Talk and switching electronics on and off. `0` follows `Everything`. |
+| `Other` | `0` | Every action no other setting covers, such as Talk, Stroke Pet and switching electronics on and off. What a pet does by itself is here too, so your Nap and Meals speeds never change how long a pet naps or eats. `0` follows `Everything`. |
 | `FullBenefits` | `true` | When true, a sped-up action still gives its full effect: a faster sleep rests you as much as a normal one. When false, a sped-up action ends early and gives only what it would in that shorter time. |
 | `Overrides` | empty | Speeds for single actions, written as `id:speed` and separated by commas, for example `112:4, 39:2`. An override beats every speed setting. `112:4` makes Use Toilet four times as fast. |
 | `FreeSecondSearch` | `false` | When true, searching a container you have already searched opens it at once. No game time passes, so it adds no exposure on an expedition. When false, every search takes its usual time, set by its speed setting or override. |
@@ -35,14 +35,14 @@ Every section has `All` (default `0`, follows `Everything`). Every single settin
 | `[Hygiene]` | `Toilet` | Use Toilet and the other toilet actions. |
 | | `Washing` | Wash Hands, Take a Bath, Brush Teeth and other washing up. |
 | `[Rest]` | `Sleep` | Sleep. |
-| | `Nap` | Snooze..., Nap and other short rests. |
+| | `Nap` | Snooze..., Nap, resting on the sofa or recliner and other short rests. |
 | `[Leisure]` | `Reading` | Books, magazines, newspapers, notes and letters. An action counts as reading when the game plays its reading animation or sound for it. |
-| | `Games` | Play Video Games, Play Darts, Use Playing Cards and trying out electronics. |
+| | `Games` | Play Video Games, Play Darts, Play foosball, pool, Use Playing Cards and trying out electronics. The darts minigame has no set time, so no speed changes it. |
 | | `Music` | Listen to Music, Listen to Radio and Put on Record. |
 | | `Dancing` | Dance. |
 | | `QuietTime` | Look Outside, Meditate, Journal and Do Yoga. |
 | | `Relaxing` | Rest, Massage, Look in Mirror, Admire and View Artwork. |
-| | `Workouts` | Work Out, Running, Do Push-ups and Use Dumbbells. |
+| | `Workouts` | Work Out, Running, Do Push-ups, Pull-ups, Climb the Monkey Bars and Use Dumbbells. |
 | `[Chores]` | `Cleaning` | Clean, Disinfect and Do Laundry. |
 | | `Organizing` | Organize Items (id 11), Put Away and Check Supplies. |
 | | `BoilingWater` | Boil Water. |
@@ -54,7 +54,7 @@ Every section has `All` (default `0`, follows `Everything`). Every single settin
 | | `Harvesting` | Harvest. |
 | | `Tending` | Remove Weeds, Remove Pests, tilling soil and using fertilizer. |
 | `[Building]` | `Repairs` | Repair, Fix Door, Restore Power and Repair Stairs. |
-| | `Reinforcing` | Reinforce Door, Reinforce Window and Upgrade Gate. |
+| | `Reinforcing` | Reinforce Door, Reinforce Window, Upgrade Gate and Apply Door Armor. |
 | | `Furnishing` | Install Furniture and Move Furniture. |
 | | `Demolishing` | Demolish, Dismantle and Scrap. |
 | | `Projects` | Create Rescue Beacon, Unlock Furniture, studying a build and other building projects. |
