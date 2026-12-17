@@ -1,5 +1,5 @@
 Name: Action Speed
-Summary: Make eating, sleeping, reading, chores, farming, crafting and every other action take less game time while still giving the full benefit, so a nap twice as fast leaves you just as rested. Set one speed for everything, per section, or for each of 39 kinds of action, plus work and walking speed for you, the robot and survivors, and expedition travel time.
+Summary: Make eating, sleeping, reading, chores, farming, crafting and every other action take less game time while still giving the full benefit, so a nap twice as fast leaves you just as rested. Set one speed for everything, per section, or for each of 39 kinds of action, plus work and walking speed for you, the robot and survivors, and trip time.
 
 Description (BBCode):
 [center][img]https://sldb.core-directive.com/media/save/1-save-safe.png[/img]
