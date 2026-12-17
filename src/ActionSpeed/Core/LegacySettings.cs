@@ -98,6 +98,28 @@ public static class LegacySettings
         return hasOldKeys && !actions.ContainsKey(EverythingKey) ? actions : null;
     }
 
+    /// <summary>
+    /// The Defenses speed a file saved before that setting existed needs, or null when it needs none. Up to 0.9.3,
+    /// loading, upgrading and modding a defensive device ran at the Repairs speed (Repairs, else [Building] All, else
+    /// Everything). Defenses follows [Defense] All, else Everything, so a player who had raised Repairs would find those
+    /// actions slower after updating. Only a file with the group settings (it has Everything) and no Defenses key gets
+    /// one; an older file is moved by <see cref="Migrate"/>, and a file that has Defenses keeps it.
+    /// </summary>
+    public static float? DefensesFromRepairs(string settingsText)
+    {
+        var actions = SectionValues(settingsText, ActionGroups.ActionsSection);
+        var defense = SectionValues(settingsText, ActionGroups.SectionOf(Group.Defenses));
+
+        if (!actions.ContainsKey(EverythingKey) || defense.ContainsKey(nameof(Group.Defenses))) return null;
+
+        var building = SectionValues(settingsText, ActionGroups.SectionOf(Group.Repairs));
+        var everything = Followed(actions, EverythingKey) ?? 1f;
+        var before = Followed(building, nameof(Group.Repairs)) ?? Followed(building, ActionGroups.AllKey) ?? everything;
+        var now = Followed(defense, ActionGroups.AllKey) ?? everything;
+
+        return before == now ? null : before;
+    }
+
     public static Migration Migrate(IReadOnlyDictionary<string, string> oldActions)
     {
         var wanted = Enum.GetValues<Group>().ToDictionary(group => group, group => OldSpeed(oldActions, group));
@@ -143,6 +165,9 @@ public static class LegacySettings
 
         return tied.Contains(1f) ? 1f : tied.Min();
     }
+
+    /// <summary>A speed setting's value, or null when it is missing or 0 or less, so it follows the speed above.</summary>
+    private static float? Followed(IReadOnlyDictionary<string, string> values, string key) => ActionSpeeds.Follow(Parse(values, key, 0f));
 
     private static float Parse(IReadOnlyDictionary<string, string> values, string key, float missing) =>
         values.TryGetValue(key, out var text) && float.TryParse(text, NumberStyles.Float, CultureInfo.InvariantCulture, out var value) ? value : missing;

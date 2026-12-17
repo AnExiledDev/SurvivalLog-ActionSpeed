@@ -17,7 +17,7 @@ namespace ActionSpeed.Adapters;
 /// </summary>
 internal sealed class ActionSettings
 {
-    public const string AllKey = "All";
+    public const string AllKey = ActionGroups.AllKey;
 
     private const string Range = "From 0.25 to 20: 1 is the game's pace, 2 is twice as fast.";
     private const string RangeChinese = "范围 0.25 到 20：1 为游戏原速，2 为两倍速。";
@@ -113,12 +113,14 @@ internal sealed class ActionSettings
             _groups.ToDictionary(pair => pair.Key, pair => pair.Value.Value)));
 
     /// <summary>
-    /// Moves a file written by an older version onto the group settings, then removes the old keys. Runs before any
-    /// setting is applied. A file that cannot be read or tidied keeps working: the old keys are only left behind.
+    /// Moves a file written by an older version onto the group settings, then removes the old keys. A file from before
+    /// Defenses existed gets it set to the Repairs speed those actions had. Runs before any setting is applied. A file
+    /// that cannot be read or tidied keeps working: the old keys are only left behind.
     /// </summary>
     public void MoveOldSettings(string? savedSettings, ConfigFile config, Action<string> log)
     {
         var oldActions = savedSettings != null && LegacySettings.Find(savedSettings) is { } found ? new Dictionary<string, string>(found) : null;
+        var defenses = savedSettings != null ? LegacySettings.DefensesFromRepairs(savedSettings) : null;
         var wasSaving = config.SaveOnConfigSet;
 
         config.SaveOnConfigSet = false;
@@ -127,9 +129,11 @@ internal sealed class ActionSettings
         {
             if (oldActions != null) Apply(LegacySettings.Migrate(oldActions), log);
 
+            if (defenses is { } speed) KeepDefensesAtRepairsSpeed(speed, log);
+
             var removed = RemoveRetiredKeys(config, log);
 
-            if (oldActions != null || removed > 0) config.Save();
+            if (oldActions != null || defenses != null || removed > 0) config.Save();
         }
         finally
         {
@@ -149,6 +153,14 @@ internal sealed class ActionSettings
             .Concat(migration.Speeds.Groups.Where(pair => pair.Value > 0f).Select(pair => $"{ActionGroups.Label(pair.Key)} x{pair.Value:0.##}"));
 
         log($"moved the old action type speeds to the new settings: Everything x{migration.Speeds.Everything:0.##}, {string.Join(", ", changed.DefaultIfEmpty("nothing else set"))}");
+    }
+
+    /// <summary>Defensive devices ran at the Repairs speed before they had their own setting, and keep it.</summary>
+    private void KeepDefensesAtRepairsSpeed(float speed, Action<string> log)
+    {
+        _groups[Group.Defenses].Value = speed;
+
+        log($"defensive devices keep the speed they had under Repairs: {ActionGroups.Label(Group.Defenses)} set to x{speed:0.##}");
     }
 
     /// <summary>The settings file as it was before this version bound its keys, or null when there is none yet.</summary>

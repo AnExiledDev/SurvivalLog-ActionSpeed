@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.10.6
+
+- Made for Survival Log 1.2.24330.
+- If you raised the Repairs speed in an older version, defensive devices keep that speed when you update. `Defenses` in `[Defense]` is set to match it once.
+
 ## 0.10.5
 
 - Made for Survival Log 1.2.24330.

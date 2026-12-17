@@ -62,6 +62,9 @@ public static class ActionGroups
     /// <summary>The section of <see cref="Group.Other"/>, which sits directly under the everything speed.</summary>
     public const string ActionsSection = "Actions";
 
+    /// <summary>The setting in each section that the section's own settings follow when they are 0.</summary>
+    public const string AllKey = "All";
+
     /// <summary>Item actions share an id with their item, offset by this.</summary>
     public const int ItemActionBase = 100000000;
 

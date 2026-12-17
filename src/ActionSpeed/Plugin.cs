@@ -20,7 +20,7 @@ namespace ActionSpeed;
 public sealed class Plugin : BasePlugin
 {
     internal const string Guid = "com.dev.survivallog.actionspeed";
-    private const string Version = "0.10.5";
+    private const string Version = "0.10.6";
     private const string ToolkitGuid = "com.dev.survivallog.exiledtoolkit";
 
     /// <summary>Lines add up over a long session, so past 1 MB the file is moved to action-speed.log.1 and started again.</summary>
