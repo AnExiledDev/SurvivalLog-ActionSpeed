@@ -6,6 +6,7 @@
     <Nullable>enable</Nullable>
     <IsPackable>false</IsPackable>
     <ImplicitUsings>enable</ImplicitUsings>
+    <ToolkitSrc>$([System.IO.Path]::GetDirectoryName($([System.IO.Path]::GetDirectoryName($([System.IO.Path]::GetDirectoryName('$(ToolkitDll)'))))))</ToolkitSrc>
   </PropertyGroup>
 
   <!-- The pure core is compiled straight in, so the tests need none of the game or BepInEx assemblies. -->
@@ -19,4 +20,11 @@
     <PackageReference Include="xunit.runner.visualstudio" Version="2.8.2" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Compile Include="$(ToolkitSrc)\Core\Phrase.cs" Link="Toolkit\Phrase.cs" />
+    <Compile Include="$(ToolkitSrc)\Core\TextsCheck.cs" Link="Toolkit\TextsCheck.cs" />
+    <Compile Include="$(ToolkitSrc)\Core\TranslationFile.cs" Link="Toolkit\TranslationFile.cs" />
+    <Compile Include="$(ToolkitSrc)\Core\TranslationCheck.cs" Link="Toolkit\TranslationCheck.cs" />
+    <EmbeddedResource Include="..\..\src\ActionSpeed\translations\*.json" LogicalName="ActionSpeed.translations.%(Filename)%(Extension)" Link="translations\%(Filename)%(Extension)" />
+  </ItemGroup>
 </Project>

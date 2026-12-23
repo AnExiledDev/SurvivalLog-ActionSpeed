@@ -1,0 +1,329 @@
+{
+  "format": 1,
+  "language": "fr-FR",
+  "name": "Français",
+  "author": "Exiled",
+  "machine": true,
+  "entries": {
+    "ActionSpeed.about.Name": {
+      "en": "Action Speed",
+      "zh": "动作加速",
+      "text": "Action Speed"
+    },
+    "ActionSpeed.about.Description": {
+      "en": "Makes everyday actions like eating, sleeping and using furniture take less game time while still giving their full benefit. You, the robot and your survivors can also walk and work faster, and crafting and expedition travel can be sped up.",
+      "zh": "让吃饭、睡觉、使用家具等日常动作花更少的游戏时间，效果却不减。你、机器人和幸存者还能走得更快、干活更快，制造和外出路程也能加快。",
+      "text": "Les actions du quotidien, comme manger, dormir et utiliser les meubles, prennent moins de temps de jeu et gardent tout leur effet. Vous, le robot et vos survivants pouvez aussi marcher et travailler plus vite, et la fabrication et les trajets d'exploration peuvent être accélérés."
+    },
+    "ActionSpeed.config.Actions.Everything": {
+      "en": "Speed of every action, unless a section's All or a single setting below says otherwise. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less counts as 1.",
+      "zh": "所有动作的速度，除非某个分类的 All 或下面的单项另有设置。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小按 1 计算。",
+      "text": "Vitesse de toutes les actions, sauf si le All d'une section ou un réglage plus bas dit autre chose. De 0.25 à 20 : 1 est le rythme du jeu, 2 va deux fois plus vite. 0 ou moins compte comme 1."
+    },
+    "ActionSpeed.config.Actions.Other": {
+      "en": "Every action no other setting covers, such as Talk, Stroke Pet and switching electronics on and off. What a pet does by itself is here too. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows Everything.",
+      "zh": "其他设置都不包含的动作，例如交谈、抚摸宠物、开关电器。宠物自己做的事也在这里。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随Everything。",
+      "text": "Toutes les actions qu'aucun autre réglage ne couvre, comme parler, caresser l'animal et allumer ou éteindre les appareils. Ce qu'un animal fait de lui-même est aussi ici. De 0.25 à 20 : 1 est le rythme du jeu, 2 va deux fois plus vite. À 0 ou moins, suit Everything."
+    },
+    "ActionSpeed.config.Actions.FullBenefits": {
+      "en": "When true, a sped-up action still gives its full effect: a faster sleep rests you as much as a normal one. When false, a sped-up action ends early and gives only what it would in that shorter time.",
+      "zh": "设为 true 时，加速的动作仍有完整效果：睡得更快也能休息得和平常一样足。设为 false 时，加速的动作会提前结束，只获得这段较短时间内的效果。",
+      "text": "Sur true, une action accélérée donne quand même tout son effet : un sommeil plus rapide repose autant qu'un sommeil normal. Sur false, elle finit plus tôt et ne donne que ce qu'elle donnerait pendant ce temps plus court."
+    },
+    "ActionSpeed.config.Actions.Overrides": {
+      "en": "Speeds for single actions, written as id:speed and separated by commas. An override beats every other speed setting. For example, 112:4 makes Use Toilet four times as fast. Every action and its id is listed in BepInEx\\action-speed-actions.txt.",
+      "zh": "单独设置某个动作的速度，格式为 id:速度，多个用英文逗号分隔。这里的设置优先于其他所有速度设置。例如 112:4 让上厕所变为四倍速。所有动作及其 id 列在 BepInEx\\action-speed-actions.txt 中。",
+      "text": "Vitesses d'actions précises, écrites id:vitesse et séparées par des virgules. Elles passent avant tous les autres réglages de vitesse. Par exemple, 112:4 rend l'usage des toilettes quatre fois plus rapide. Toutes les actions et leur id sont dans BepInEx\\action-speed-actions.txt."
+    },
+    "ActionSpeed.config.Actions.FreeSecondSearch": {
+      "en": "When true, searching a container you have already searched opens it at once. No game time passes, so it adds no exposure on an expedition. When false, every search takes its usual time, set by its speed setting or override.",
+      "zh": "设为 true 时，搜寻已经搜过的容器会立即打开：不花时间，外出探索时也不会因此增加暴露值。设为 false 时，每次搜寻都按平常的时间进行，也就是它的速度设置或单独设置给出的时间。",
+      "text": "Sur true, un conteneur déjà fouillé s'ouvre tout de suite. Aucun temps de jeu ne passe, donc rien ne s'ajoute à l'exposition en exploration. Sur false, chaque fouille prend son temps habituel, selon son réglage de vitesse ou Overrides."
+    },
+    "ActionSpeed.config.Building.All": {
+      "en": "Speed of repairs, reinforcing, furniture, demolishing and building projects, unless a single setting below says otherwise. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows Everything in [Actions].",
+      "zh": "修理、加固、家具、拆除和建造项目的速度，除非下面的单项另有设置。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随 [Actions] 的 Everything。",
+      "text": "Vitesse pour les réparations, les renforts, les meubles, la démolition et les constructions, sauf si un réglage plus bas dit autre chose. De 0.25 à 20 : 1 est le rythme du jeu, 2 va deux fois plus vite. À 0 ou moins, suit Everything de [Actions]."
+    },
+    "ActionSpeed.config.Building.Repairs": {
+      "en": "Repairs, such as Repair, Fix Door, Restore Power and Repair Stairs. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "修理，例如修理设施、修补房门、修复电力、修楼梯。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "Réparations, comme réparer, réparer une porte, rétablir le courant et réparer l'escalier. De 0.25 à 20 : 1 est le rythme du jeu, 2 va deux fois plus vite. À 0 ou moins, suit All de cette section."
+    },
+    "ActionSpeed.config.Building.Reinforcing": {
+      "en": "Reinforcing, such as Reinforce Door, Reinforce Window and Upgrade Gate. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "加固，例如加固房门、加固窗户、升级大门。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "Renforts, comme renforcer une porte, renforcer une fenêtre et améliorer le portail. De 0.25 à 20 : 1 est le rythme du jeu, 2 va deux fois plus vite. À 0 ou moins, suit All de cette section."
+    },
+    "ActionSpeed.config.Building.Furnishing": {
+      "en": "Install Furniture and Move Furniture, including moves planned in Overall Layout. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "安装家具、移动家具，也包括在整体布局里安排的移动。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "Installer et déplacer des meubles, y compris les déplacements prévus dans l'agencement général. De 0.25 à 20 : 1 est le rythme du jeu, 2 va deux fois plus vite. À 0 ou moins, suit All de cette section."
+    },
+    "ActionSpeed.config.Building.Demolishing": {
+      "en": "Demolish, Dismantle and Scrap. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "拆除设施和回收。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "Démolir, démonter et mettre à la casse. De 0.25 à 20 : 1 est le rythme du jeu, 2 va deux fois plus vite. À 0 ou moins, suit All de cette section."
+    },
+    "ActionSpeed.config.Building.Projects": {
+      "en": "Building projects, such as Create Rescue Beacon, Unlock Furniture and studying a build. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "建造项目，例如制作救援信标、解锁家具、研究构造。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "Projets de construction, comme créer la balise de secours, débloquer un meuble et étudier une construction. De 0.25 à 20 : 1 est le rythme du jeu, 2 va deux fois plus vite. À 0 ou moins, suit All de cette section."
+    },
+    "ActionSpeed.config.Chores.All": {
+      "en": "Speed of cleaning, organizing, boiling water, power, unpacking and salvaging, unless a single setting below says otherwise. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows Everything in [Actions].",
+      "zh": "打扫、整理、烧水、发电、拆封和回收的速度，除非下面的单项另有设置。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随 [Actions] 的 Everything。",
+      "text": "Vitesse pour le ménage, le rangement, l'eau à bouillir, l'énergie, le déballage et la récupération, sauf si un réglage plus bas dit autre chose. De 0.25 à 20 : 1 est le rythme du jeu, 2 va deux fois plus vite. À 0 ou moins, suit Everything de [Actions]."
+    },
+    "ActionSpeed.config.Chores.Cleaning": {
+      "en": "Cleaning, such as Clean, Disinfect and Do Laundry. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "打扫，例如打扫卫生、消毒、洗衣服。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "Ménage, comme nettoyer, désinfecter et faire la lessive. De 0.25 à 20 : 1 est le rythme du jeu, 2 va deux fois plus vite. À 0 ou moins, suit All de cette section."
+    },
+    "ActionSpeed.config.Chores.Organizing": {
+      "en": "Organizing, such as Organize Items, Put Away and Check Supplies. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "整理，例如整理物品、收起来、清点物资。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "Rangement, comme trier les objets, ranger et vérifier les provisions. De 0.25 à 20 : 1 est le rythme du jeu, 2 va deux fois plus vite. À 0 ou moins, suit All de cette section."
+    },
+    "ActionSpeed.config.Chores.BoilingWater": {
+      "en": "Boil Water. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "烧水。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "Faire bouillir de l'eau. De 0.25 à 20 : 1 est le rythme du jeu, 2 va deux fois plus vite. À 0 ou moins, suit All de cette section."
+    },
+    "ActionSpeed.config.Chores.Power": {
+      "en": "Power, such as Manual Power Generation and Turn On Generator. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "电力，例如手动发电、开启发电机。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "Énergie, comme produire du courant à la main et allumer le générateur. De 0.25 à 20 : 1 est le rythme du jeu, 2 va deux fois plus vite. À 0 ou moins, suit All de cette section."
+    },
+    "ActionSpeed.config.Chores.Unpacking": {
+      "en": "Unpacking furniture packages and opening packs and gift boxes, such as Open Fruit Crate. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "拆封家具包裹，打开物资包和礼盒，例如打开水果箱。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "Déballer les colis de meubles, ouvrir les paquets et les boîtes cadeaux, comme une caisse de fruits. De 0.25 à 20 : 1 est le rythme du jeu, 2 va deux fois plus vite. À 0 ou moins, suit All de cette section."
+    },
+    "ActionSpeed.config.Chores.Salvaging": {
+      "en": "Salvaging collectibles, such as Take Apart Chime, Break Trinket and Flatten Can. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "回收收藏品，例如拆开风铃、敲碎摆件、压扁易拉罐。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "Récupérer sur les objets de collection, comme démonter un carillon, casser un bibelot et aplatir une canette. De 0.25 à 20 : 1 est le rythme du jeu, 2 va deux fois plus vite. À 0 ou moins, suit All de cette section."
+    },
+    "ActionSpeed.config.Defense.All": {
+      "en": "Speed of traps, throwing and defensive devices, unless a single setting below says otherwise. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows Everything in [Actions].",
+      "zh": "陷阱、投掷和防御装置的速度，除非下面的单项另有设置。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随 [Actions] 的 Everything。",
+      "text": "Vitesse pour les pièges, les lancers et les appareils de défense, sauf si un réglage plus bas dit autre chose. De 0.25 à 20 : 1 est le rythme du jeu, 2 va deux fois plus vite. À 0 ou moins, suit Everything de [Actions]."
+    },
+    "ActionSpeed.config.Defense.Traps": {
+      "en": "Set Trap, Install Trap, Dismantle Trap and Move Trap. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "设置、安装、拆除和移动陷阱。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "Poser, installer, démonter et déplacer un piège. De 0.25 à 20 : 1 est le rythme du jeu, 2 va deux fois plus vite. À 0 ou moins, suit All de cette section."
+    },
+    "ActionSpeed.config.Defense.Throwing": {
+      "en": "Throwing, such as Throw Molotov Cocktail, Throw Glow Stick and Fire Flare. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "投掷，例如投掷燃烧瓶、扔荧光棒、发射信号弹。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "Lancers, comme jeter un cocktail Molotov ou un bâton lumineux et tirer une fusée éclairante. De 0.25 à 20 : 1 est le rythme du jeu, 2 va deux fois plus vite. À 0 ou moins, suit All de cette section."
+    },
+    "ActionSpeed.config.Defense.Defenses": {
+      "en": "Work on defensive devices, such as Load, Reload All, Upgrade Device, Store/Retrieve Ammo and installing or removing mods. Repairing one is under Repairs in [Building]. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "操作防御装置，例如装填、全部装填、升级装置、存取弹药，以及装上或卸下改装件。修理防御装置算在 [Building] 的 Repairs 里。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "Travail sur les appareils de défense, comme charger, tout recharger, améliorer, ranger ou reprendre des munitions et poser ou retirer des modifications. Leur réparation est sous Repairs dans [Building]. De 0.25 à 20 : 1 est le rythme du jeu, 2 va deux fois plus vite. À 0 ou moins, suit All de cette section."
+    },
+    "ActionSpeed.config.Eating.All": {
+      "en": "Speed of eating and drinking, unless a single setting below says otherwise. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows Everything in [Actions].",
+      "zh": "吃喝的速度，除非下面的单项另有设置。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随 [Actions] 的 Everything。",
+      "text": "Vitesse pour manger et boire, sauf si un réglage plus bas dit autre chose. De 0.25 à 20 : 1 est le rythme du jeu, 2 va deux fois plus vite. À 0 ou moins, suit Everything de [Actions]."
+    },
+    "ActionSpeed.config.Eating.Meals": {
+      "en": "Meals and ingredients, such as Eat Crackers, Eat Carrot and Eat Mushroom Soup. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "正餐和食材，例如吃苏打饼干、品尝胡萝卜、吃蘑菇汤。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "Repas et ingrédients, comme manger des crackers, une carotte ou une soupe aux champignons. De 0.25 à 20 : 1 est le rythme du jeu, 2 va deux fois plus vite. À 0 ou moins, suit All de cette section."
+    },
+    "ActionSpeed.config.Eating.Snacks": {
+      "en": "Snacks and fruit, such as Eat Cookies, Eat Candy, Eat Banana and Eat Potato Chips. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "零食和水果，例如吃饼干、吃糖、品尝香蕉、吃薯片。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "En-cas et fruits, comme manger des biscuits, des bonbons, une banane ou des chips. De 0.25 à 20 : 1 est le rythme du jeu, 2 va deux fois plus vite. À 0 ou moins, suit All de cette section."
+    },
+    "ActionSpeed.config.Eating.Drinks": {
+      "en": "Drinks, such as Drink Coffee, Drink Cola and Drink Whisky. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "饮品，例如品尝咖啡、品尝可乐、喝威士忌。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "Boissons, comme boire un café, un cola ou un whisky. De 0.25 à 20 : 1 est le rythme du jeu, 2 va deux fois plus vite. À 0 ou moins, suit All de cette section."
+    },
+    "ActionSpeed.config.Farming.All": {
+      "en": "Speed of planting, watering, harvesting and tending crops, unless a single setting below says otherwise. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows Everything in [Actions].",
+      "zh": "播种、浇水、收获和照料作物的速度，除非下面的单项另有设置。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随 [Actions] 的 Everything。",
+      "text": "Vitesse pour planter, arroser, récolter et entretenir les cultures, sauf si un réglage plus bas dit autre chose. De 0.25 à 20 : 1 est le rythme du jeu, 2 va deux fois plus vite. À 0 ou moins, suit Everything de [Actions]."
+    },
+    "ActionSpeed.config.Farming.Planting": {
+      "en": "Planting seeds and transplanting. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "播种和移植。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "Planter des graines et repiquer. De 0.25 à 20 : 1 est le rythme du jeu, 2 va deux fois plus vite. À 0 ou moins, suit All de cette section."
+    },
+    "ActionSpeed.config.Farming.Watering": {
+      "en": "Watering crops. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "浇水。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "Arroser les cultures. De 0.25 à 20 : 1 est le rythme du jeu, 2 va deux fois plus vite. À 0 ou moins, suit All de cette section."
+    },
+    "ActionSpeed.config.Farming.Harvesting": {
+      "en": "Harvest. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "收获。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "Récolter. De 0.25 à 20 : 1 est le rythme du jeu, 2 va deux fois plus vite. À 0 ou moins, suit All de cette section."
+    },
+    "ActionSpeed.config.Farming.Tending": {
+      "en": "Tending crops, such as Remove Weeds, Remove Pests, tilling soil and using fertilizer. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "照料作物，例如除草、除虫、翻土和施肥。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "Entretien des cultures, comme désherber, enlever les nuisibles, labourer et mettre de l'engrais. De 0.25 à 20 : 1 est le rythme du jeu, 2 va deux fois plus vite. À 0 ou moins, suit All de cette section."
+    },
+    "ActionSpeed.config.Health.All": {
+      "en": "Speed of medicine, sickness and passing moods, unless a single setting below says otherwise. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows Everything in [Actions].",
+      "zh": "用药、生病和一时的情绪的速度，除非下面的单项另有设置。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随 [Actions] 的 Everything。",
+      "text": "Vitesse pour les soins, les maladies et les humeurs passagères, sauf si un réglage plus bas dit autre chose. De 0.25 à 20 : 1 est le rythme du jeu, 2 va deux fois plus vite. À 0 ou moins, suit Everything de [Actions]."
+    },
+    "ActionSpeed.config.Health.Medicine": {
+      "en": "Medicine and first aid, such as Take Meds, Eat Vitamins, Use Bandage and Patch Yourself Up. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "用药和急救，例如吃治疗药、吃维生素、使用绷带、治愈自己。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "Médicaments et premiers soins, comme prendre un médicament ou des vitamines, mettre un bandage et se soigner. De 0.25 à 20 : 1 est le rythme du jeu, 2 va deux fois plus vite. À 0 ou moins, suit All de cette section."
+    },
+    "ActionSpeed.config.Health.Sickness": {
+      "en": "Vomiting and Diarrhea. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "呕吐和腹泻。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "Vomissements et diarrhée. De 0.25 à 20 : 1 est le rythme du jeu, 2 va deux fois plus vite. À 0 ou moins, suit All de cette section."
+    },
+    "ActionSpeed.config.Health.Moods": {
+      "en": "Short moments like Hungry..., Tired..., Sad... and feeling cold. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "短暂的情绪反应，例如「好饿！」「好困！」「好低落！」和觉得冷。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "Courts moments comme la faim, la fatigue, la tristesse et le froid. De 0.25 à 20 : 1 est le rythme du jeu, 2 va deux fois plus vite. À 0 ou moins, suit All de cette section."
+    },
+    "ActionSpeed.config.Hygiene.All": {
+      "en": "Speed of the toilet and washing, unless a single setting below says otherwise. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows Everything in [Actions].",
+      "zh": "如厕和洗漱的速度，除非下面的单项另有设置。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随 [Actions] 的 Everything。",
+      "text": "Vitesse pour les toilettes et la toilette, sauf si un réglage plus bas dit autre chose. De 0.25 à 20 : 1 est le rythme du jeu, 2 va deux fois plus vite. À 0 ou moins, suit Everything de [Actions]."
+    },
+    "ActionSpeed.config.Hygiene.Toilet": {
+      "en": "Use Toilet and the other toilet actions. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "上厕所（坐下就开始……）和其他如厕动作。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "Aller aux toilettes et les autres actions des toilettes. De 0.25 à 20 : 1 est le rythme du jeu, 2 va deux fois plus vite. À 0 ou moins, suit All de cette section."
+    },
+    "ActionSpeed.config.Hygiene.Washing": {
+      "en": "Washing up, such as Wash Hands, Take a Bath and Brush Teeth. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "洗漱，例如洗手、洗澡、刷牙。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "Se laver, comme se laver les mains, prendre un bain et se brosser les dents. De 0.25 à 20 : 1 est le rythme du jeu, 2 va deux fois plus vite. À 0 ou moins, suit All de cette section."
+    },
+    "ActionSpeed.config.Leisure.All": {
+      "en": "Speed of reading, games, music, dancing, quiet time, relaxing and working out, unless a single setting below says otherwise. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows Everything in [Actions].",
+      "zh": "阅读、游戏、音乐、跳舞、独处、放松和锻炼的速度，除非下面的单项另有设置。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随 [Actions] 的 Everything。",
+      "text": "Vitesse pour la lecture, les jeux, la musique, la danse, les moments calmes, la détente et le sport, sauf si un réglage plus bas dit autre chose. De 0.25 à 20 : 1 est le rythme du jeu, 2 va deux fois plus vite. À 0 ou moins, suit Everything de [Actions]."
+    },
+    "ActionSpeed.config.Leisure.Reading": {
+      "en": "Reading books, magazines, newspapers, notes and letters. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "阅读书籍、杂志、报纸、笔记和信件。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "Lire des livres, des magazines, des journaux, des notes et des lettres. De 0.25 à 20 : 1 est le rythme du jeu, 2 va deux fois plus vite. À 0 ou moins, suit All de cette section."
+    },
+    "ActionSpeed.config.Leisure.Games": {
+      "en": "Games, such as Play Video Games, Play Darts, Play foosball, Use Playing Cards, Play Army Chess and trying out electronics. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "游戏，例如玩电视游戏、玩下飞镖、玩桌上足球、使用纸牌、下军棋，以及试玩电器。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "Jeux, comme les jeux vidéo, les fléchettes, le baby-foot, les cartes, les échecs militaires et essayer des appareils. De 0.25 à 20 : 1 est le rythme du jeu, 2 va deux fois plus vite. À 0 ou moins, suit All de cette section."
+    },
+    "ActionSpeed.config.Leisure.Music": {
+      "en": "Music, such as Listen to Music, Listen to Radio and Put on Record. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "音乐，例如听音乐、听收音机、放唱片。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "Musique, comme écouter de la musique ou la radio et mettre un disque. De 0.25 à 20 : 1 est le rythme du jeu, 2 va deux fois plus vite. À 0 ou moins, suit All de cette section."
+    },
+    "ActionSpeed.config.Leisure.Dancing": {
+      "en": "Dance. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "跳舞。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "Danser. De 0.25 à 20 : 1 est le rythme du jeu, 2 va deux fois plus vite. À 0 ou moins, suit All de cette section."
+    },
+    "ActionSpeed.config.Leisure.QuietTime": {
+      "en": "Quiet time, such as Look Outside, Meditate, Journal and Do Yoga. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "独处时光，例如观察窗外、冥想、写日记、瑜伽。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "Moments calmes, comme regarder dehors, méditer, écrire son journal et faire du yoga. De 0.25 à 20 : 1 est le rythme du jeu, 2 va deux fois plus vite. À 0 ou moins, suit All de cette section."
+    },
+    "ActionSpeed.config.Leisure.Relaxing": {
+      "en": "Relaxing, such as Rest, Massage, Look in Mirror, Admire and View Artwork. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "放松，例如休息、按摩、照镜子、鉴赏、欣赏画作。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "Détente, comme se reposer, se faire masser, se regarder dans le miroir, admirer et contempler une œuvre. De 0.25 à 20 : 1 est le rythme du jeu, 2 va deux fois plus vite. À 0 ou moins, suit All de cette section."
+    },
+    "ActionSpeed.config.Leisure.Workouts": {
+      "en": "Exercise, such as Work Out, Running, Do Push-ups, Pull-ups and Use Dumbbells. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "运动，例如锻炼、跑步、做俯卧撑、引体向上、使用哑铃。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "Exercice, comme s'entraîner, courir, faire des pompes et des tractions et utiliser des haltères. De 0.25 à 20 : 1 est le rythme du jeu, 2 va deux fois plus vite. À 0 ou moins, suit All de cette section."
+    },
+    "ActionSpeed.config.Rest.All": {
+      "en": "Speed of sleeping and napping, unless a single setting below says otherwise. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows Everything in [Actions].",
+      "zh": "睡觉和打盹的速度，除非下面的单项另有设置。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随 [Actions] 的 Everything。",
+      "text": "Vitesse pour le sommeil et les siestes, sauf si un réglage plus bas dit autre chose. De 0.25 à 20 : 1 est le rythme du jeu, 2 va deux fois plus vite. À 0 ou moins, suit Everything de [Actions]."
+    },
+    "ActionSpeed.config.Rest.Sleep": {
+      "en": "Sleep. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "睡觉。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "Dormir. De 0.25 à 20 : 1 est le rythme du jeu, 2 va deux fois plus vite. À 0 ou moins, suit All de cette section."
+    },
+    "ActionSpeed.config.Rest.Nap": {
+      "en": "Naps and short rests, such as Snooze..., Nap and resting on the sofa. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "打盹和小憩，例如打盹、小睡一会、在沙发上休息。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "Siestes et petites pauses, comme somnoler, faire la sieste et se reposer sur le canapé. De 0.25 à 20 : 1 est le rythme du jeu, 2 va deux fois plus vite. À 0 ou moins, suit All de cette section."
+    },
+    "ActionSpeed.config.Scavenging.All": {
+      "en": "Speed of searching, breaking in, inspecting and drones, unless a single setting below says otherwise. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows Everything in [Actions].",
+      "zh": "搜索、破门开锁、查看和无人机的速度，除非下面的单项另有设置。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随 [Actions] 的 Everything。",
+      "text": "Vitesse pour la fouille, l'effraction, l'inspection et les drones, sauf si un réglage plus bas dit autre chose. De 0.25 à 20 : 1 est le rythme du jeu, 2 va deux fois plus vite. À 0 ou moins, suit Everything de [Actions]."
+    },
+    "ActionSpeed.config.Scavenging.Searching": {
+      "en": "Search and taking supplies. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "搜索和拿取物资。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "Fouiller et prendre des provisions. De 0.25 à 20 : 1 est le rythme du jeu, 2 va deux fois plus vite. À 0 ou moins, suit All de cette section."
+    },
+    "ActionSpeed.config.Scavenging.BreakingIn": {
+      "en": "Getting through locks and doors, such as Unlock, Pry Open, Pick Lock, Force Open and Cut open. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "开锁破门，例如解锁、强行撬开、撬锁、强行打开、剪开。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "Passer les serrures et les portes, comme déverrouiller, forcer au pied-de-biche, crocheter, enfoncer et découper. De 0.25 à 20 : 1 est le rythme du jeu, 2 va deux fois plus vite. À 0 ou moins, suit All de cette section."
+    },
+    "ActionSpeed.config.Scavenging.Inspecting": {
+      "en": "Looking things over, such as View, Look Closely and Leaf Through. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "查看物品，例如查看、仔细看看、翻阅。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "Examiner, comme regarder, regarder de près et feuilleter. De 0.25 à 20 : 1 est le rythme du jeu, 2 va deux fois plus vite. À 0 ou moins, suit All de cette section."
+    },
+    "ActionSpeed.config.Scavenging.Drones": {
+      "en": "Drone work, such as Drone Patrol and Drone Scavenging. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "无人机任务，例如无人机巡逻、无人机搜刮。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "Travail du drone, comme la patrouille et la collecte. De 0.25 à 20 : 1 est le rythme du jeu, 2 va deux fois plus vite. À 0 ou moins, suit All de cette section."
+    },
+    "ActionSpeed.config.Speed.Crafting": {
+      "en": "Speed of crafting at a workbench. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less counts as 1.",
+      "zh": "工作台手工制作的速度。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小按 1 计算。",
+      "text": "Vitesse de fabrication à l'établi. De 0.25 à 20 : 1 est le rythme du jeu, 2 va deux fois plus vite. 0 ou moins compte comme 1."
+    },
+    "ActionSpeed.config.Speed.Travel": {
+      "en": "Speed of the trip between home and an expedition place, going out and coming home. The map shows the new time. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less counts as 1.",
+      "zh": "往返家与外出地点的路程速度，去程和回程都算。地图上会显示新的时间。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小按 1 计算。",
+      "text": "Vitesse du trajet entre la maison et un lieu d'exploration, à l'aller comme au retour. La carte affiche le nouveau temps. De 0.25 à 20 : 1 est le rythme du jeu, 2 va deux fois plus vite. 0 ou moins compte comme 1."
+    },
+    "ActionSpeed.config.Walking.Speed": {
+      "en": "How fast the character you control walks. From 0.25 to 5: 1 is the game's speed, 2 is twice as fast.",
+      "zh": "你操控的角色的行走速度。范围 0.25 到 5：1 为游戏原速，2 为两倍速。",
+      "text": "Vitesse de marche du personnage que vous contrôlez. De 0.25 à 5 : 1 est la vitesse du jeu, 2 va deux fois plus vite."
+    },
+    "ActionSpeed.config.Walking.RobotSpeed": {
+      "en": "How fast robots move. From 0.25 to 5: 1 is the game's speed, 2 is twice as fast.",
+      "zh": "机器人的移动速度。范围 0.25 到 5：1 为游戏原速，2 为两倍速。",
+      "text": "Vitesse de déplacement des robots. De 0.25 à 5 : 1 est la vitesse du jeu, 2 va deux fois plus vite."
+    },
+    "ActionSpeed.config.Walking.SurvivorSpeed": {
+      "en": "How fast other people at your base walk. Enemies always keep the game's speed. From 0.25 to 5: 1 is the game's speed, 2 is twice as fast.",
+      "zh": "基地里其他人的行走速度。敌人始终保持游戏原速。范围 0.25 到 5：1 为游戏原速，2 为两倍速。",
+      "text": "Vitesse de marche des autres personnes de votre base. Les ennemis gardent toujours la vitesse du jeu. De 0.25 à 5 : 1 est la vitesse du jeu, 2 va deux fois plus vite."
+    },
+    "ActionSpeed.config.Work.Speed": {
+      "en": "How fast the character you control does every action, on top of each action's own speed. The action still gives its full effect. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less counts as 1.",
+      "zh": "你操控的角色做每个动作的速度，叠加在各动作自己的速度之上。动作仍有完整效果。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小按 1 计算。",
+      "text": "Vitesse à laquelle le personnage que vous contrôlez fait toutes les actions, en plus de la vitesse propre à chaque action. L'action garde tout son effet. De 0.25 à 20 : 1 est le rythme du jeu, 2 va deux fois plus vite. 0 ou moins compte comme 1."
+    },
+    "ActionSpeed.config.Work.RobotSpeed": {
+      "en": "How fast robots do every action, on top of each action's own speed. The action still gives its full effect. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less counts as 1.",
+      "zh": "机器人做每个动作的速度，叠加在各动作自己的速度之上。动作仍有完整效果。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小按 1 计算。",
+      "text": "Vitesse à laquelle les robots font toutes les actions, en plus de la vitesse propre à chaque action. L'action garde tout son effet. De 0.25 à 20 : 1 est le rythme du jeu, 2 va deux fois plus vite. 0 ou moins compte comme 1."
+    },
+    "ActionSpeed.config.Work.SurvivorSpeed": {
+      "en": "How fast other people at your base do every action, on top of each action's own speed. The action still gives its full effect. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less counts as 1.",
+      "zh": "基地里其他人做每个动作的速度，叠加在各动作自己的速度之上。动作仍有完整效果。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小按 1 计算。",
+      "text": "Vitesse à laquelle les autres personnes de votre base font toutes les actions, en plus de la vitesse propre à chaque action. L'action garde tout son effet. De 0.25 à 20 : 1 est le rythme du jeu, 2 va deux fois plus vite. 0 ou moins compte comme 1."
+    }
+  }
+}

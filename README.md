@@ -22,7 +22,7 @@ In Survival Log every action costs game time: eating, using furniture, treating 
 
 Action Speed doesn't write any data of its own into your save, and it doesn't edit game files. It does change how much you get done in a day, and your save reflects that. A craft that is running when you save keeps its shorter time in the save. You can remove the mod at any time, and actions started after that take the game's time again.
 
-Each setting in the config file says what it covers, in English and Chinese. On Mod Manager's Mods screen, the settings show in English, Chinese, Korean, Japanese, Russian and French. Korean, Japanese, Russian and French are machine translations and need Exiled's Toolkit 0.46.0 or later. The game has no French pack, so to get French, pick it in the Toolkit's `Language` setting. Action ids work in any game language, and the action list shows names in the language the game is set to.
+Each setting in the config file says what it covers, in English and Chinese. On Mod Manager's Mods screen, the settings show in English, Chinese, Korean, Japanese, Russian and French. Korean, Japanese, Russian and French are machine translations and need Exiled's Toolkit 0.47.0 or later. The game has no French pack, so to get French, pick it in the Toolkit's `Language` setting. Action ids work in any game language, and the action list shows names in the language the game is set to.
 
 ## How it works
 

@@ -28,7 +28,7 @@ Short chores eat your day in Survival Log. Action Speed lets you choose how much
 [*][b]Trips and crafting:[/b] make expedition trips shorter or longer, and set a speed for crafting at a workbench.[/*]
 [*][b]Free second search:[/b] a container you already searched opens at once. Off by default.[/*]
 [*][b]Each world keeps its own speeds,[/b] and changes apply right away.[/*]
-[*][b]Settings in six languages[/b] on Mod Manager's Mods screen: English, Chinese, Korean, Japanese, Russian and French. Korean, Japanese, Russian and French are machine translations and need Exiled's Toolkit 0.46.0 or later. The game has no French pack, so to get French, pick it in Exiled's Toolkit's Language setting.[/*]
+[*][b]Settings in six languages[/b] on Mod Manager's Mods screen: English, Chinese, Korean, Japanese, Russian and French. Korean, Japanese, Russian and French are machine translations and need Exiled's Toolkit 0.47.0 or later. The game has no French pack, so to get French, pick it in Exiled's Toolkit's Language setting.[/*]
 [/list]
 
 [h2]What it touches[/h2]
@@ -61,7 +61,7 @@ For bugs, send BepInEx\LogOutput.log and BepInEx\action-speed.log.
 [*][b]路程和制造：[/b]缩短或延长外出路程，并为工作台制造单独设置速度。[/*]
 [*][b]搜过的不再花时间：[/b]已经搜过的容器会立即打开。默认关闭。[/*]
 [*][b]每个存档有自己的速度设置，[/b]改动立即生效。[/*]
-[*][b]设置有六种语言，[/b]在 Mod Manager 的「模组」界面显示：英文、中文、韩文、日文、俄文和法文。韩文、日文、俄文和法文是机器翻译，需要 Exiled's Toolkit 0.46.0 或更高版本。游戏没有法语翻译包，想用法语请在 Exiled's Toolkit 的「Language」设置中选择。[/*]
+[*][b]设置有六种语言，[/b]在 Mod Manager 的「模组」界面显示：英文、中文、韩文、日文、俄文和法文。韩文、日文、俄文和法文是机器翻译，需要 Exiled's Toolkit 0.47.0 或更高版本。游戏没有法语翻译包，想用法语请在 Exiled's Toolkit 的「Language」设置中选择。[/*]
 [/list]
 
 [h2]会用到什么[/h2]

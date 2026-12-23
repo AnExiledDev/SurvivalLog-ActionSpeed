@@ -1,0 +1,329 @@
+{
+  "format": 1,
+  "language": "ko-KR",
+  "name": "한국어",
+  "author": "Exiled",
+  "machine": true,
+  "entries": {
+    "ActionSpeed.about.Name": {
+      "en": "Action Speed",
+      "zh": "动作加速",
+      "text": "Action Speed"
+    },
+    "ActionSpeed.about.Description": {
+      "en": "Makes everyday actions like eating, sleeping and using furniture take less game time while still giving their full benefit. You, the robot and your survivors can also walk and work faster, and crafting and expedition travel can be sped up.",
+      "zh": "让吃饭、睡觉、使用家具等日常动作花更少的游戏时间，效果却不减。你、机器人和幸存者还能走得更快、干活更快，制造和外出路程也能加快。",
+      "text": "먹기, 잠자기, 가구 사용 같은 일상 행동에 드는 게임 시간을 줄이고 효과는 그대로 유지합니다. 나와 로봇, 생존자가 더 빨리 걷고 일하게 할 수 있고, 제작과 탐색 이동 시간도 줄일 수 있습니다."
+    },
+    "ActionSpeed.config.Actions.Everything": {
+      "en": "Speed of every action, unless a section's All or a single setting below says otherwise. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less counts as 1.",
+      "zh": "所有动作的速度，除非某个分类的 All 或下面的单项另有设置。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小按 1 计算。",
+      "text": "모든 행동의 속도입니다. 섹션의 All이나 아래의 개별 설정이 있으면 그 값을 씁니다. 범위는 0.25부터 20까지이며, 1은 게임 기본 속도, 2는 두 배 속도입니다. 0 이하는 1로 칩니다."
+    },
+    "ActionSpeed.config.Actions.Other": {
+      "en": "Every action no other setting covers, such as Talk, Stroke Pet and switching electronics on and off. What a pet does by itself is here too. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows Everything.",
+      "zh": "其他设置都不包含的动作，例如交谈、抚摸宠物、开关电器。宠物自己做的事也在这里。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随Everything。",
+      "text": "다른 설정에 들어가지 않는 모든 행동입니다. 대화, 반려동물 쓰다듬기, 전자 기기 켜고 끄기 등이 있습니다. 반려동물이 스스로 하는 행동도 여기에 들어갑니다. 범위는 0.25부터 20까지이며, 1은 게임 기본 속도, 2는 두 배 속도입니다. 0 이하면 Everything을 따릅니다."
+    },
+    "ActionSpeed.config.Actions.FullBenefits": {
+      "en": "When true, a sped-up action still gives its full effect: a faster sleep rests you as much as a normal one. When false, a sped-up action ends early and gives only what it would in that shorter time.",
+      "zh": "设为 true 时，加速的动作仍有完整效果：睡得更快也能休息得和平常一样足。设为 false 时，加速的动作会提前结束，只获得这段较短时间内的效果。",
+      "text": "true면 빨라진 행동도 효과를 모두 줍니다. 빨리 자도 평소처럼 쉰 것이 됩니다. false면 빨라진 행동이 일찍 끝나고 그 짧은 시간만큼의 효과만 줍니다."
+    },
+    "ActionSpeed.config.Actions.Overrides": {
+      "en": "Speeds for single actions, written as id:speed and separated by commas. An override beats every other speed setting. For example, 112:4 makes Use Toilet four times as fast. Every action and its id is listed in BepInEx\\action-speed-actions.txt.",
+      "zh": "单独设置某个动作的速度，格式为 id:速度，多个用英文逗号分隔。这里的设置优先于其他所有速度设置。例如 112:4 让上厕所变为四倍速。所有动作及其 id 列在 BepInEx\\action-speed-actions.txt 中。",
+      "text": "개별 행동의 속도입니다. id:속도 형식으로 쓰고 쉼표로 구분합니다. 여기에 쓴 값은 다른 모든 속도 설정보다 우선합니다. 예를 들어 112:4는 화장실 사용을 네 배 빠르게 합니다. 모든 행동과 id는 BepInEx\\action-speed-actions.txt에 있습니다."
+    },
+    "ActionSpeed.config.Actions.FreeSecondSearch": {
+      "en": "When true, searching a container you have already searched opens it at once. No game time passes, so it adds no exposure on an expedition. When false, every search takes its usual time, set by its speed setting or override.",
+      "zh": "设为 true 时，搜寻已经搜过的容器会立即打开：不花时间，外出探索时也不会因此增加暴露值。设为 false 时，每次搜寻都按平常的时间进行，也就是它的速度设置或单独设置给出的时间。",
+      "text": "true면 이미 수색한 보관함을 다시 수색할 때 바로 열립니다. 게임 시간이 흐르지 않아 탐색 중에도 노출이 오르지 않습니다. false면 모든 수색에 평소 시간이 걸리며, 속도 설정이나 Overrides를 따릅니다."
+    },
+    "ActionSpeed.config.Building.All": {
+      "en": "Speed of repairs, reinforcing, furniture, demolishing and building projects, unless a single setting below says otherwise. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows Everything in [Actions].",
+      "zh": "修理、加固、家具、拆除和建造项目的速度，除非下面的单项另有设置。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随 [Actions] 的 Everything。",
+      "text": "수리, 보강, 가구, 철거, 건설 속도입니다. 아래에 따로 설정한 값이 있으면 그 값을 씁니다. 범위는 0.25부터 20까지이며, 1은 게임 기본 속도, 2는 두 배 속도입니다. 0 이하면 [Actions]의 Everything을 따릅니다."
+    },
+    "ActionSpeed.config.Building.Repairs": {
+      "en": "Repairs, such as Repair, Fix Door, Restore Power and Repair Stairs. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "修理，例如修理设施、修补房门、修复电力、修楼梯。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "수리입니다. 수리, 문 고치기, 전력 복구, 계단 수리 등이 있습니다. 범위는 0.25부터 20까지이며, 1은 게임 기본 속도, 2는 두 배 속도입니다. 0 이하면 이 섹션의 All을 따릅니다."
+    },
+    "ActionSpeed.config.Building.Reinforcing": {
+      "en": "Reinforcing, such as Reinforce Door, Reinforce Window and Upgrade Gate. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "加固，例如加固房门、加固窗户、升级大门。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "보강입니다. 문 보강, 창문 보강, 대문 업그레이드 등이 있습니다. 범위는 0.25부터 20까지이며, 1은 게임 기본 속도, 2는 두 배 속도입니다. 0 이하면 이 섹션의 All을 따릅니다."
+    },
+    "ActionSpeed.config.Building.Furnishing": {
+      "en": "Install Furniture and Move Furniture, including moves planned in Overall Layout. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "安装家具、移动家具，也包括在整体布局里安排的移动。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "가구 설치와 가구 이동입니다. 전체 배치에서 계획한 이동도 포함합니다. 범위는 0.25부터 20까지이며, 1은 게임 기본 속도, 2는 두 배 속도입니다. 0 이하면 이 섹션의 All을 따릅니다."
+    },
+    "ActionSpeed.config.Building.Demolishing": {
+      "en": "Demolish, Dismantle and Scrap. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "拆除设施和回收。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "철거, 해체, 폐기입니다. 범위는 0.25부터 20까지이며, 1은 게임 기본 속도, 2는 두 배 속도입니다. 0 이하면 이 섹션의 All을 따릅니다."
+    },
+    "ActionSpeed.config.Building.Projects": {
+      "en": "Building projects, such as Create Rescue Beacon, Unlock Furniture and studying a build. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "建造项目，例如制作救援信标、解锁家具、研究构造。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "건설 프로젝트입니다. 구조 신호기 만들기, 가구 해금, 건축 연구 등이 있습니다. 범위는 0.25부터 20까지이며, 1은 게임 기본 속도, 2는 두 배 속도입니다. 0 이하면 이 섹션의 All을 따릅니다."
+    },
+    "ActionSpeed.config.Chores.All": {
+      "en": "Speed of cleaning, organizing, boiling water, power, unpacking and salvaging, unless a single setting below says otherwise. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows Everything in [Actions].",
+      "zh": "打扫、整理、烧水、发电、拆封和回收的速度，除非下面的单项另有设置。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随 [Actions] 的 Everything。",
+      "text": "청소, 정리, 물 끓이기, 전력, 포장 풀기, 분해 속도입니다. 아래에 따로 설정한 값이 있으면 그 값을 씁니다. 범위는 0.25부터 20까지이며, 1은 게임 기본 속도, 2는 두 배 속도입니다. 0 이하면 [Actions]의 Everything을 따릅니다."
+    },
+    "ActionSpeed.config.Chores.Cleaning": {
+      "en": "Cleaning, such as Clean, Disinfect and Do Laundry. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "打扫，例如打扫卫生、消毒、洗衣服。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "청소입니다. 청소, 소독, 빨래 등이 있습니다. 범위는 0.25부터 20까지이며, 1은 게임 기본 속도, 2는 두 배 속도입니다. 0 이하면 이 섹션의 All을 따릅니다."
+    },
+    "ActionSpeed.config.Chores.Organizing": {
+      "en": "Organizing, such as Organize Items, Put Away and Check Supplies. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "整理，例如整理物品、收起来、清点物资。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "정리입니다. 물건 정리, 치우기, 물자 확인 등이 있습니다. 범위는 0.25부터 20까지이며, 1은 게임 기본 속도, 2는 두 배 속도입니다. 0 이하면 이 섹션의 All을 따릅니다."
+    },
+    "ActionSpeed.config.Chores.BoilingWater": {
+      "en": "Boil Water. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "烧水。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "물 끓이기입니다. 범위는 0.25부터 20까지이며, 1은 게임 기본 속도, 2는 두 배 속도입니다. 0 이하면 이 섹션의 All을 따릅니다."
+    },
+    "ActionSpeed.config.Chores.Power": {
+      "en": "Power, such as Manual Power Generation and Turn On Generator. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "电力，例如手动发电、开启发电机。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "전력입니다. 수동 발전, 발전기 켜기 등이 있습니다. 범위는 0.25부터 20까지이며, 1은 게임 기본 속도, 2는 두 배 속도입니다. 0 이하면 이 섹션의 All을 따릅니다."
+    },
+    "ActionSpeed.config.Chores.Unpacking": {
+      "en": "Unpacking furniture packages and opening packs and gift boxes, such as Open Fruit Crate. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "拆封家具包裹，打开物资包和礼盒，例如打开水果箱。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "가구 패키지 풀기와 팩, 선물 상자 열기입니다. 과일 상자 열기 등이 있습니다. 범위는 0.25부터 20까지이며, 1은 게임 기본 속도, 2는 두 배 속도입니다. 0 이하면 이 섹션의 All을 따릅니다."
+    },
+    "ActionSpeed.config.Chores.Salvaging": {
+      "en": "Salvaging collectibles, such as Take Apart Chime, Break Trinket and Flatten Can. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "回收收藏品，例如拆开风铃、敲碎摆件、压扁易拉罐。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "수집품 분해입니다. 풍경 분해, 장식품 부수기, 캔 납작하게 하기 등이 있습니다. 범위는 0.25부터 20까지이며, 1은 게임 기본 속도, 2는 두 배 속도입니다. 0 이하면 이 섹션의 All을 따릅니다."
+    },
+    "ActionSpeed.config.Defense.All": {
+      "en": "Speed of traps, throwing and defensive devices, unless a single setting below says otherwise. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows Everything in [Actions].",
+      "zh": "陷阱、投掷和防御装置的速度，除非下面的单项另有设置。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随 [Actions] 的 Everything。",
+      "text": "덫, 던지기, 방어 장치 속도입니다. 아래에 따로 설정한 값이 있으면 그 값을 씁니다. 범위는 0.25부터 20까지이며, 1은 게임 기본 속도, 2는 두 배 속도입니다. 0 이하면 [Actions]의 Everything을 따릅니다."
+    },
+    "ActionSpeed.config.Defense.Traps": {
+      "en": "Set Trap, Install Trap, Dismantle Trap and Move Trap. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "设置、安装、拆除和移动陷阱。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "덫 놓기, 설치, 해체, 이동입니다. 범위는 0.25부터 20까지이며, 1은 게임 기본 속도, 2는 두 배 속도입니다. 0 이하면 이 섹션의 All을 따릅니다."
+    },
+    "ActionSpeed.config.Defense.Throwing": {
+      "en": "Throwing, such as Throw Molotov Cocktail, Throw Glow Stick and Fire Flare. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "投掷，例如投掷燃烧瓶、扔荧光棒、发射信号弹。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "던지기입니다. 화염병 던지기, 야광봉 던지기, 신호탄 쏘기 등이 있습니다. 범위는 0.25부터 20까지이며, 1은 게임 기본 속도, 2는 두 배 속도입니다. 0 이하면 이 섹션의 All을 따릅니다."
+    },
+    "ActionSpeed.config.Defense.Defenses": {
+      "en": "Work on defensive devices, such as Load, Reload All, Upgrade Device, Store/Retrieve Ammo and installing or removing mods. Repairing one is under Repairs in [Building]. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "操作防御装置，例如装填、全部装填、升级装置、存取弹药，以及装上或卸下改装件。修理防御装置算在 [Building] 的 Repairs 里。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "방어 장치 작업입니다. 장전, 모두 재장전, 장치 업그레이드, 탄약 넣기와 꺼내기, 개조 부품 설치와 제거 등이 있습니다. 장치 수리는 [Building]의 Repairs에 있습니다. 범위는 0.25부터 20까지이며, 1은 게임 기본 속도, 2는 두 배 속도입니다. 0 이하면 이 섹션의 All을 따릅니다."
+    },
+    "ActionSpeed.config.Eating.All": {
+      "en": "Speed of eating and drinking, unless a single setting below says otherwise. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows Everything in [Actions].",
+      "zh": "吃喝的速度，除非下面的单项另有设置。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随 [Actions] 的 Everything。",
+      "text": "먹기와 마시기 속도입니다. 아래에 따로 설정한 값이 있으면 그 값을 씁니다. 범위는 0.25부터 20까지이며, 1은 게임 기본 속도, 2는 두 배 속도입니다. 0 이하면 [Actions]의 Everything을 따릅니다."
+    },
+    "ActionSpeed.config.Eating.Meals": {
+      "en": "Meals and ingredients, such as Eat Crackers, Eat Carrot and Eat Mushroom Soup. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "正餐和食材，例如吃苏打饼干、品尝胡萝卜、吃蘑菇汤。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "식사와 식재료입니다. 크래커, 당근, 버섯 수프 먹기 등이 있습니다. 범위는 0.25부터 20까지이며, 1은 게임 기본 속도, 2는 두 배 속도입니다. 0 이하면 이 섹션의 All을 따릅니다."
+    },
+    "ActionSpeed.config.Eating.Snacks": {
+      "en": "Snacks and fruit, such as Eat Cookies, Eat Candy, Eat Banana and Eat Potato Chips. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "零食和水果，例如吃饼干、吃糖、品尝香蕉、吃薯片。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "간식과 과일입니다. 쿠키, 사탕, 바나나, 감자칩 먹기 등이 있습니다. 범위는 0.25부터 20까지이며, 1은 게임 기본 속도, 2는 두 배 속도입니다. 0 이하면 이 섹션의 All을 따릅니다."
+    },
+    "ActionSpeed.config.Eating.Drinks": {
+      "en": "Drinks, such as Drink Coffee, Drink Cola and Drink Whisky. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "饮品，例如品尝咖啡、品尝可乐、喝威士忌。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "음료입니다. 커피, 콜라, 위스키 마시기 등이 있습니다. 범위는 0.25부터 20까지이며, 1은 게임 기본 속도, 2는 두 배 속도입니다. 0 이하면 이 섹션의 All을 따릅니다."
+    },
+    "ActionSpeed.config.Farming.All": {
+      "en": "Speed of planting, watering, harvesting and tending crops, unless a single setting below says otherwise. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows Everything in [Actions].",
+      "zh": "播种、浇水、收获和照料作物的速度，除非下面的单项另有设置。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随 [Actions] 的 Everything。",
+      "text": "심기, 물 주기, 수확, 작물 돌보기 속도입니다. 아래에 따로 설정한 값이 있으면 그 값을 씁니다. 범위는 0.25부터 20까지이며, 1은 게임 기본 속도, 2는 두 배 속도입니다. 0 이하면 [Actions]의 Everything을 따릅니다."
+    },
+    "ActionSpeed.config.Farming.Planting": {
+      "en": "Planting seeds and transplanting. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "播种和移植。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "씨앗 심기와 옮겨심기입니다. 범위는 0.25부터 20까지이며, 1은 게임 기본 속도, 2는 두 배 속도입니다. 0 이하면 이 섹션의 All을 따릅니다."
+    },
+    "ActionSpeed.config.Farming.Watering": {
+      "en": "Watering crops. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "浇水。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "작물에 물 주기입니다. 범위는 0.25부터 20까지이며, 1은 게임 기본 속도, 2는 두 배 속도입니다. 0 이하면 이 섹션의 All을 따릅니다."
+    },
+    "ActionSpeed.config.Farming.Harvesting": {
+      "en": "Harvest. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "收获。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "수확입니다. 범위는 0.25부터 20까지이며, 1은 게임 기본 속도, 2는 두 배 속도입니다. 0 이하면 이 섹션의 All을 따릅니다."
+    },
+    "ActionSpeed.config.Farming.Tending": {
+      "en": "Tending crops, such as Remove Weeds, Remove Pests, tilling soil and using fertilizer. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "照料作物，例如除草、除虫、翻土和施肥。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "작물 돌보기입니다. 잡초 뽑기, 해충 제거, 흙 갈기, 비료 주기 등이 있습니다. 범위는 0.25부터 20까지이며, 1은 게임 기본 속도, 2는 두 배 속도입니다. 0 이하면 이 섹션의 All을 따릅니다."
+    },
+    "ActionSpeed.config.Health.All": {
+      "en": "Speed of medicine, sickness and passing moods, unless a single setting below says otherwise. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows Everything in [Actions].",
+      "zh": "用药、生病和一时的情绪的速度，除非下面的单项另有设置。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随 [Actions] 的 Everything。",
+      "text": "약, 병, 잠깐의 기분 속도입니다. 아래에 따로 설정한 값이 있으면 그 값을 씁니다. 범위는 0.25부터 20까지이며, 1은 게임 기본 속도, 2는 두 배 속도입니다. 0 이하면 [Actions]의 Everything을 따릅니다."
+    },
+    "ActionSpeed.config.Health.Medicine": {
+      "en": "Medicine and first aid, such as Take Meds, Eat Vitamins, Use Bandage and Patch Yourself Up. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "用药和急救，例如吃治疗药、吃维生素、使用绷带、治愈自己。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "약과 응급 처치입니다. 약 먹기, 비타민 먹기, 붕대 사용, 상처 치료 등이 있습니다. 범위는 0.25부터 20까지이며, 1은 게임 기본 속도, 2는 두 배 속도입니다. 0 이하면 이 섹션의 All을 따릅니다."
+    },
+    "ActionSpeed.config.Health.Sickness": {
+      "en": "Vomiting and Diarrhea. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "呕吐和腹泻。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "구토와 설사입니다. 범위는 0.25부터 20까지이며, 1은 게임 기본 속도, 2는 두 배 속도입니다. 0 이하면 이 섹션의 All을 따릅니다."
+    },
+    "ActionSpeed.config.Health.Moods": {
+      "en": "Short moments like Hungry..., Tired..., Sad... and feeling cold. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "短暂的情绪反应，例如「好饿！」「好困！」「好低落！」和觉得冷。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "배고픔, 피곤함, 슬픔, 추위 같은 짧은 순간입니다. 범위는 0.25부터 20까지이며, 1은 게임 기본 속도, 2는 두 배 속도입니다. 0 이하면 이 섹션의 All을 따릅니다."
+    },
+    "ActionSpeed.config.Hygiene.All": {
+      "en": "Speed of the toilet and washing, unless a single setting below says otherwise. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows Everything in [Actions].",
+      "zh": "如厕和洗漱的速度，除非下面的单项另有设置。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随 [Actions] 的 Everything。",
+      "text": "화장실과 씻기 속도입니다. 아래에 따로 설정한 값이 있으면 그 값을 씁니다. 범위는 0.25부터 20까지이며, 1은 게임 기본 속도, 2는 두 배 속도입니다. 0 이하면 [Actions]의 Everything을 따릅니다."
+    },
+    "ActionSpeed.config.Hygiene.Toilet": {
+      "en": "Use Toilet and the other toilet actions. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "上厕所（坐下就开始……）和其他如厕动作。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "화장실 사용과 그 밖의 화장실 행동입니다. 범위는 0.25부터 20까지이며, 1은 게임 기본 속도, 2는 두 배 속도입니다. 0 이하면 이 섹션의 All을 따릅니다."
+    },
+    "ActionSpeed.config.Hygiene.Washing": {
+      "en": "Washing up, such as Wash Hands, Take a Bath and Brush Teeth. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "洗漱，例如洗手、洗澡、刷牙。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "씻기입니다. 손 씻기, 목욕, 양치 등이 있습니다. 범위는 0.25부터 20까지이며, 1은 게임 기본 속도, 2는 두 배 속도입니다. 0 이하면 이 섹션의 All을 따릅니다."
+    },
+    "ActionSpeed.config.Leisure.All": {
+      "en": "Speed of reading, games, music, dancing, quiet time, relaxing and working out, unless a single setting below says otherwise. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows Everything in [Actions].",
+      "zh": "阅读、游戏、音乐、跳舞、独处、放松和锻炼的速度，除非下面的单项另有设置。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随 [Actions] 的 Everything。",
+      "text": "독서, 게임, 음악, 춤, 조용한 시간, 휴식, 운동 속도입니다. 아래에 따로 설정한 값이 있으면 그 값을 씁니다. 범위는 0.25부터 20까지이며, 1은 게임 기본 속도, 2는 두 배 속도입니다. 0 이하면 [Actions]의 Everything을 따릅니다."
+    },
+    "ActionSpeed.config.Leisure.Reading": {
+      "en": "Reading books, magazines, newspapers, notes and letters. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "阅读书籍、杂志、报纸、笔记和信件。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "책, 잡지, 신문, 메모, 편지 읽기입니다. 범위는 0.25부터 20까지이며, 1은 게임 기본 속도, 2는 두 배 속도입니다. 0 이하면 이 섹션의 All을 따릅니다."
+    },
+    "ActionSpeed.config.Leisure.Games": {
+      "en": "Games, such as Play Video Games, Play Darts, Play foosball, Use Playing Cards, Play Army Chess and trying out electronics. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "游戏，例如玩电视游戏、玩下飞镖、玩桌上足球、使用纸牌、下军棋，以及试玩电器。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "게임입니다. 비디오 게임, 다트, 테이블 축구, 카드, 군기 놀이, 전자 기기 만져 보기 등이 있습니다. 범위는 0.25부터 20까지이며, 1은 게임 기본 속도, 2는 두 배 속도입니다. 0 이하면 이 섹션의 All을 따릅니다."
+    },
+    "ActionSpeed.config.Leisure.Music": {
+      "en": "Music, such as Listen to Music, Listen to Radio and Put on Record. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "音乐，例如听音乐、听收音机、放唱片。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "음악입니다. 음악 듣기, 라디오 듣기, 레코드 틀기 등이 있습니다. 범위는 0.25부터 20까지이며, 1은 게임 기본 속도, 2는 두 배 속도입니다. 0 이하면 이 섹션의 All을 따릅니다."
+    },
+    "ActionSpeed.config.Leisure.Dancing": {
+      "en": "Dance. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "跳舞。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "춤입니다. 범위는 0.25부터 20까지이며, 1은 게임 기본 속도, 2는 두 배 속도입니다. 0 이하면 이 섹션의 All을 따릅니다."
+    },
+    "ActionSpeed.config.Leisure.QuietTime": {
+      "en": "Quiet time, such as Look Outside, Meditate, Journal and Do Yoga. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "独处时光，例如观察窗外、冥想、写日记、瑜伽。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "조용한 시간입니다. 밖 내다보기, 명상, 일기 쓰기, 요가 등이 있습니다. 범위는 0.25부터 20까지이며, 1은 게임 기본 속도, 2는 두 배 속도입니다. 0 이하면 이 섹션의 All을 따릅니다."
+    },
+    "ActionSpeed.config.Leisure.Relaxing": {
+      "en": "Relaxing, such as Rest, Massage, Look in Mirror, Admire and View Artwork. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "放松，例如休息、按摩、照镜子、鉴赏、欣赏画作。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "휴식입니다. 쉬기, 마사지, 거울 보기, 감상하기, 그림 보기 등이 있습니다. 범위는 0.25부터 20까지이며, 1은 게임 기본 속도, 2는 두 배 속도입니다. 0 이하면 이 섹션의 All을 따릅니다."
+    },
+    "ActionSpeed.config.Leisure.Workouts": {
+      "en": "Exercise, such as Work Out, Running, Do Push-ups, Pull-ups and Use Dumbbells. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "运动，例如锻炼、跑步、做俯卧撑、引体向上、使用哑铃。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "운동입니다. 운동하기, 달리기, 팔굽혀펴기, 턱걸이, 아령 들기 등이 있습니다. 범위는 0.25부터 20까지이며, 1은 게임 기본 속도, 2는 두 배 속도입니다. 0 이하면 이 섹션의 All을 따릅니다."
+    },
+    "ActionSpeed.config.Rest.All": {
+      "en": "Speed of sleeping and napping, unless a single setting below says otherwise. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows Everything in [Actions].",
+      "zh": "睡觉和打盹的速度，除非下面的单项另有设置。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随 [Actions] 的 Everything。",
+      "text": "잠과 낮잠 속도입니다. 아래에 따로 설정한 값이 있으면 그 값을 씁니다. 범위는 0.25부터 20까지이며, 1은 게임 기본 속도, 2는 두 배 속도입니다. 0 이하면 [Actions]의 Everything을 따릅니다."
+    },
+    "ActionSpeed.config.Rest.Sleep": {
+      "en": "Sleep. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "睡觉。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "잠자기입니다. 범위는 0.25부터 20까지이며, 1은 게임 기본 속도, 2는 두 배 속도입니다. 0 이하면 이 섹션의 All을 따릅니다."
+    },
+    "ActionSpeed.config.Rest.Nap": {
+      "en": "Naps and short rests, such as Snooze..., Nap and resting on the sofa. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "打盹和小憩，例如打盹、小睡一会、在沙发上休息。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "낮잠과 짧은 휴식입니다. 선잠, 낮잠, 소파에서 쉬기 등이 있습니다. 범위는 0.25부터 20까지이며, 1은 게임 기본 속도, 2는 두 배 속도입니다. 0 이하면 이 섹션의 All을 따릅니다."
+    },
+    "ActionSpeed.config.Scavenging.All": {
+      "en": "Speed of searching, breaking in, inspecting and drones, unless a single setting below says otherwise. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows Everything in [Actions].",
+      "zh": "搜索、破门开锁、查看和无人机的速度，除非下面的单项另有设置。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随 [Actions] 的 Everything。",
+      "text": "수색, 침입, 살펴보기, 드론 속도입니다. 아래에 따로 설정한 값이 있으면 그 값을 씁니다. 범위는 0.25부터 20까지이며, 1은 게임 기본 속도, 2는 두 배 속도입니다. 0 이하면 [Actions]의 Everything을 따릅니다."
+    },
+    "ActionSpeed.config.Scavenging.Searching": {
+      "en": "Search and taking supplies. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "搜索和拿取物资。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "수색과 물자 가져가기입니다. 범위는 0.25부터 20까지이며, 1은 게임 기본 속도, 2는 두 배 속도입니다. 0 이하면 이 섹션의 All을 따릅니다."
+    },
+    "ActionSpeed.config.Scavenging.BreakingIn": {
+      "en": "Getting through locks and doors, such as Unlock, Pry Open, Pick Lock, Force Open and Cut open. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "开锁破门，例如解锁、强行撬开、撬锁、强行打开、剪开。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "자물쇠와 문 뚫기입니다. 열기, 비틀어 열기, 자물쇠 따기, 강제로 열기, 잘라 열기 등이 있습니다. 범위는 0.25부터 20까지이며, 1은 게임 기본 속도, 2는 두 배 속도입니다. 0 이하면 이 섹션의 All을 따릅니다."
+    },
+    "ActionSpeed.config.Scavenging.Inspecting": {
+      "en": "Looking things over, such as View, Look Closely and Leaf Through. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "查看物品，例如查看、仔细看看、翻阅。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "살펴보기입니다. 보기, 자세히 보기, 넘겨 보기 등이 있습니다. 범위는 0.25부터 20까지이며, 1은 게임 기본 속도, 2는 두 배 속도입니다. 0 이하면 이 섹션의 All을 따릅니다."
+    },
+    "ActionSpeed.config.Scavenging.Drones": {
+      "en": "Drone work, such as Drone Patrol and Drone Scavenging. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less follows All in this section.",
+      "zh": "无人机任务，例如无人机巡逻、无人机搜刮。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小表示跟随本分类的 All。",
+      "text": "드론 작업입니다. 드론 순찰, 드론 채집 등이 있습니다. 범위는 0.25부터 20까지이며, 1은 게임 기본 속도, 2는 두 배 속도입니다. 0 이하면 이 섹션의 All을 따릅니다."
+    },
+    "ActionSpeed.config.Speed.Crafting": {
+      "en": "Speed of crafting at a workbench. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less counts as 1.",
+      "zh": "工作台手工制作的速度。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小按 1 计算。",
+      "text": "작업대 제작 속도입니다. 범위는 0.25부터 20까지이며, 1은 게임 기본 속도, 2는 두 배 속도입니다. 0 이하는 1로 칩니다."
+    },
+    "ActionSpeed.config.Speed.Travel": {
+      "en": "Speed of the trip between home and an expedition place, going out and coming home. The map shows the new time. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less counts as 1.",
+      "zh": "往返家与外出地点的路程速度，去程和回程都算。地图上会显示新的时间。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小按 1 计算。",
+      "text": "집과 탐색 장소 사이를 오갈 때의 속도입니다. 갈 때와 돌아올 때 모두 적용됩니다. 지도에 바뀐 시간이 표시됩니다. 범위는 0.25부터 20까지이며, 1은 게임 기본 속도, 2는 두 배 속도입니다. 0 이하는 1로 칩니다."
+    },
+    "ActionSpeed.config.Walking.Speed": {
+      "en": "How fast the character you control walks. From 0.25 to 5: 1 is the game's speed, 2 is twice as fast.",
+      "zh": "你操控的角色的行走速度。范围 0.25 到 5：1 为游戏原速，2 为两倍速。",
+      "text": "조작 중인 캐릭터가 걷는 속도입니다. 범위는 0.25부터 5까지이며, 1은 게임 기본 속도, 2는 두 배 속도입니다."
+    },
+    "ActionSpeed.config.Walking.RobotSpeed": {
+      "en": "How fast robots move. From 0.25 to 5: 1 is the game's speed, 2 is twice as fast.",
+      "zh": "机器人的移动速度。范围 0.25 到 5：1 为游戏原速，2 为两倍速。",
+      "text": "로봇이 움직이는 속도입니다. 범위는 0.25부터 5까지이며, 1은 게임 기본 속도, 2는 두 배 속도입니다."
+    },
+    "ActionSpeed.config.Walking.SurvivorSpeed": {
+      "en": "How fast other people at your base walk. Enemies always keep the game's speed. From 0.25 to 5: 1 is the game's speed, 2 is twice as fast.",
+      "zh": "基地里其他人的行走速度。敌人始终保持游戏原速。范围 0.25 到 5：1 为游戏原速，2 为两倍速。",
+      "text": "기지에 있는 다른 사람들이 걷는 속도입니다. 적은 항상 게임 기본 속도입니다. 범위는 0.25부터 5까지이며, 1은 게임 기본 속도, 2는 두 배 속도입니다."
+    },
+    "ActionSpeed.config.Work.Speed": {
+      "en": "How fast the character you control does every action, on top of each action's own speed. The action still gives its full effect. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less counts as 1.",
+      "zh": "你操控的角色做每个动作的速度，叠加在各动作自己的速度之上。动作仍有完整效果。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小按 1 计算。",
+      "text": "조작 중인 캐릭터가 모든 행동을 하는 속도입니다. 각 행동의 속도에 곱해집니다. 행동의 효과는 그대로입니다. 범위는 0.25부터 20까지이며, 1은 게임 기본 속도, 2는 두 배 속도입니다. 0 이하는 1로 칩니다."
+    },
+    "ActionSpeed.config.Work.RobotSpeed": {
+      "en": "How fast robots do every action, on top of each action's own speed. The action still gives its full effect. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less counts as 1.",
+      "zh": "机器人做每个动作的速度，叠加在各动作自己的速度之上。动作仍有完整效果。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小按 1 计算。",
+      "text": "로봇이 모든 행동을 하는 속도입니다. 각 행동의 속도에 곱해집니다. 행동의 효과는 그대로입니다. 범위는 0.25부터 20까지이며, 1은 게임 기본 속도, 2는 두 배 속도입니다. 0 이하는 1로 칩니다."
+    },
+    "ActionSpeed.config.Work.SurvivorSpeed": {
+      "en": "How fast other people at your base do every action, on top of each action's own speed. The action still gives its full effect. From 0.25 to 20: 1 is the game's pace, 2 is twice as fast. 0 or less counts as 1.",
+      "zh": "基地里其他人做每个动作的速度，叠加在各动作自己的速度之上。动作仍有完整效果。范围 0.25 到 20：1 为游戏原速，2 为两倍速。0 或更小按 1 计算。",
+      "text": "기지에 있는 다른 사람들이 모든 행동을 하는 속도입니다. 각 행동의 속도에 곱해집니다. 행동의 효과는 그대로입니다. 범위는 0.25부터 20까지이며, 1은 게임 기본 속도, 2는 두 배 속도입니다. 0 이하는 1로 칩니다."
+    }
+  }
+}
