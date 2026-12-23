@@ -24,7 +24,7 @@ Short chores eat your day in Survival Log. Action Speed lets you choose how much
 [/list]
 Action Speed doesn't write any data of its own into your save, and it doesn't edit game files. It does change how much game time things take, and your save reflects that. You can remove it at any time, and actions started after that take the game's time again.
 
-Every setting in the config file is explained in English and Chinese.
+Every setting in the config file is explained in English and Chinese. On Mod Manager's Mods screen, the settings show in English, Chinese, Korean, Japanese, Russian and French. Korean, Japanese, Russian and French are machine translations and need Exiled's Toolkit 0.46.0 or later. The game has no French pack, so to get French, pick it in the Toolkit's Language setting.
 
 [size=5]Known issues[/size]
 Action speeds apply to everyone doing an action, survivors and the robot included. The bar over a character's head keeps up with a sped-up action, but other times the game shows may still show the full length, even though the action ends sooner. The workbench progress bar may show the game's time while a sped-up craft finishes sooner.
@@ -84,7 +84,7 @@ Open source under MIT: [url=https://github.com/AnExiledDev/SurvivalLog-ActionSpe
 [/list]
 Action Speed 不会往存档里写入自己的数据，也不会修改游戏文件。但它确实改变了各种事情花费的游戏时间，存档也会反映这一点。随时可以移除，移除后新开始的动作会恢复游戏原本的时长。
 
-配置文件中的每项设置都有英文和中文说明。
+配置文件中的每项设置都有英文和中文说明。在 Mod Manager 的「模组」界面，设置支持英文、中文、韩文、日文、俄文和法文。韩文、日文、俄文和法文是机器翻译，需要 Exiled's Toolkit 0.46.0 或更高版本。游戏没有法语翻译包，想用法语请在 Toolkit 的「Language」设置中选择。
 
 [size=5]已知问题[/size]
 动作速度对所有执行该动作的人都生效，包括幸存者和机器人。角色头顶的进度条会随加速的动作一起走完，但游戏在别处显示的时间可能仍是原本的完整时长，而动作本身会更早结束。工作台的进度条可能显示游戏原本的时间，而实际所需时间更短。
