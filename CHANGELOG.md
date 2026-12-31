@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.10.8
+
+- Now in Spanish too. This is a machine translation. For Spanish you need Exiled's Toolkit 0.53.1 or later.
+
 ## 0.10.7
 
 - Made for Survival Log 1.2.24806.
